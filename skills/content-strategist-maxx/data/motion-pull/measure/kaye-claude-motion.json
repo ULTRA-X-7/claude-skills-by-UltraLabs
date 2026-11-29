@@ -1,0 +1,30 @@
+{
+ "id": "AsvN_feasyY",
+ "label": "kaye-claude-motion",
+ "channel": "kaye.creatives",
+ "seconds": 743.7,
+ "fps": 23.98,
+ "shots": 246,
+ "cuts_per_min": 19.8,
+ "shot_median_s": 1.75,
+ "shot_p10_s": 0.79,
+ "shot_p90_s": 6.51,
+ "shot_longest_s": 29.8,
+ "first15_shot_median_s": 3.42,
+ "still_share": 0.68,
+ "longest_hold_s": 15.8,
+ "holds_over_1s": 121,
+ "motion_mean": 1.9,
+ "moves_measured": 127,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.28,
+  "middle peak (ease in and out)": 0.49,
+  "late peak (speeds up)": 0.14,
+  "flat (linear)": 0.09
+ },
+ "bpm_est": 92.3,
+ "beat_strength": 0.009,
+ "cut_on_beat_lift": 0.95,
+ "cut_on_beat_share": 0.2,
+ "cut_on_beat_chance": 0.21
+}

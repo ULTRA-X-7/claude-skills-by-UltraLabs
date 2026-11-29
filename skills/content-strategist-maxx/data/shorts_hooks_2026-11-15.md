@@ -1,0 +1,390 @@
+## Fireship (median 1,300,000 views)
+- 6.7x | 8,700,000 | Why do computers suck at math?
+  - 0-3s: I always thought computers were better at math and people until I tried to add
+  - 0-8s: I always thought computers were better at math and people until I tried to add 0.1 to 0.2 and got an answer of
+- 4.0x | 5,200,000 | the untold history of web development
+  - 0-3s: 1990 HTML is invented 94 CSS
+  - 0-8s: 1990 HTML is invented 94 CSS invented to fix HTML 95 JavaScript invented to fix HTML
+- 2.8x | 3,600,000 | Why do computers use RGB for colors, and not RBY?
+  - 0-3s: in kindergarten they taught us that the primary colors were red blue
+  - 0-8s: in kindergarten they taught us that the primary colors were red blue and yellow but that was a lie when you print something it starts with white paper then makes a bunch of little
+- 2.5x | 3,300,000 | 7 killer website features
+  - 0-3s: every modern website needs seven features one legally
+  - 0-8s: every modern website needs seven features one legally you need the user to accept cookies to exploit their privacy for advertisers provide multiple options
+- 2.3x | 3,000,000 | real eyes realize AI lies
+  - 0-3s: I was in a virtual meeting yesterday and this dude would not stop making
+  - 0-8s: I was in a virtual meeting yesterday and this dude would not stop making eye contact with me it was creepy but also fake he used nvidia's new eye contact AI
+- 2.3x | 3,000,000 | how god programmed birds probably
+  - 0-3s: just look at this block of birds it's so Majestic but how do they
+  - 0-8s: just look at this block of birds it's so Majestic but how do they all fly together in unison like that it's not magic it's an algorithm built into nature and we can easily
+- 2.3x | 3,000,000 | Uh oh... AI-search engine for developers has emerged
+  - 0-3s: just as I predicted a few weeks ago a brand new search engine for developers
+  - 0-8s: just as I predicted a few weeks ago a brand new search engine for developers has emerged if you ask chat EBT to write you a tutorial with the latest next JS version that dropped
+- 2.2x | 2,800,000 | my code works... why?
+  - 0-3s: so i'm coding along just fine then out of nowhere this error comes up
+  - 0-8s: so i'm coding along just fine then out of nowhere this error comes up man i hate programming i know i should have written a test first but it's too late now i could try to fix my code
+
+## LinusTechTips (median 1,200,000 views)
+- 35.8x | 43,000,000 | this old laptop is still insane
+  - 0-3s: This old laptop is one of the most insane
+  - 0-8s: This old laptop is one of the most insane builds that I have ever seen. While this 8-year-old laptop specs are nothing to be blown away over
+- 23.3x | 28,000,000 | I Spilled Liquid on my PC...now what?
+  - 0-3s: OH, NO.
+  - 0-8s: OH, NO. WHAT DO WHAT DO I DO? >> Shut down and unplug all the things. We need to get our power supply
+- 14.2x | 17,000,000 | USB Colors have meanings?
+  - 0-3s: Did you know that the color of a USB port is commonly an indicator
+  - 0-8s: Did you know that the color of a USB port is commonly an indicator of both its speed and features? White is for USB 1, which was introduced over 30
+- 12.5x | 15,000,000 | Correct Way to Apply Thermal Paste
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 8.2x | 9,900,000 | Dropping the Steam Controller INTENTIONALLY
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 7.8x | 9,400,000 | first person to say hi gets free PC
+  - 0-3s: First person who walks up and says hi, they get a computer. Take a little
+  - 0-8s: First person who walks up and says hi, they get a computer. Take a little break. >> Yeah, probably. >> Here, you can carry it. >> Oh my god. >> What
+- 6.9x | 8,300,000 | cooling a pc with oil
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.3x | 7,600,000 | Linus Torvalds Accidentally Slams Elon Musk
+  - 0-3s: It was a recent thing. Developers were asked to
+  - 0-8s: It was a recent thing. Developers were asked to say how many lines of code they wrote, and if it wasn't enough, they were terminated. >> Anybody who thinks that's
+
+## Mrwhosetheboss (median 7,850,000 views)
+- 36.2x | 284,000,000 | $1000 RC Cars vs Boats
+  - 0-3s: $10 remote control boat versus $10 remote control car.
+  - 0-8s: $10 remote control boat versus $10 remote control car. Let's go. Oh, car wins. $30 boat. Go.
+- 13.8x | 108,000,000 | 5 Most Painful Alarm Clocks 😭
+  - 0-3s: Five most painful alarm clocks in the world.
+  - 0-8s: Five most painful alarm clocks in the world. Number five is the dumbbell alarm, which doesn't just get you out of bed, but you actually have to do 30 bicep curls
+- 13.1x | 103,000,000 | LOUDEST Whistle In The World
+  - 0-3s: normal whistle all the way to the loudest whistle in the world this thing
+  - 0-8s: normal whistle all the way to the loudest whistle in the world this thing cost 50 cents and you can kind of tell wow that's
+- 10.1x | 79,000,000 | The BRIGHTEST Phone Flash In The World
+  - 0-3s: this is an iPhone and this is the largest iPhone in the world
+  - 0-8s: this is an iPhone and this is the largest iPhone in the world and just to give you an idea check out how bright this flash is so let's get the thing powered up
+- 9.7x | 76,000,000 | $1 vs $2,500 Lightsaber
+  - 0-3s: $1 lightsaber all the way to a $2,500 lightsaber
+  - 0-8s: $1 lightsaber all the way to a $2,500 lightsaber starting with the $1 actually have to inflate it first does this make you feel like a
+- 9.7x | 76,000,000 | $10 vs $1,000 Air Purifier
+  - 0-3s: $10 air purifier all the way to $1,000 air purifier.
+  - 0-8s: $10 air purifier all the way to $1,000 air purifier. Okay, $10 purifier. Let's fill this up with smoke and then see how much it can clear in 5 minutes. 3 2 1.
+- 8.0x | 63,000,000 | The REAL Military Phone Case
+  - 0-3s: This is the $150 Juggernaut phone case
+  - 0-8s: This is the $150 Juggernaut phone case that's actually used by the real military. Let's see how tough it is. Oh, and
+- 7.1x | 56,000,000 | Fastest RC Boat EVER!?
+  - 0-3s: $10 all the way to a $1,000 remote control boat. So,
+  - 0-8s: $10 all the way to a $1,000 remote control boat. So, this is a $10 boat. Where are you going? What the hell are you doing? $30 boat. Oh,
+
+## NetworkChuck (median 134,000 views)
+- 119.4x | 16,000,000 | You can make INVISIBLE folders?!?!
+  - 0-3s: did you know you can't name a folder Con in Windows no
+  - 0-8s: did you know you can't name a folder Con in Windows no seriously go try it I'll just create a new folder c-o-n window says no you also can't name it aux
+- 70.1x | 9,400,000 | NEW Raspberry Pi AI Hat Is a Massive Upgrade
+  - 0-3s: Raspberry Pi released this today. The Raspberry Pi
+  - 0-8s: Raspberry Pi released this today. The Raspberry Pi AI Hat Plus 2. Bit of a mouthful, but let me show you why this thing is awesome. Because this is
+- 36.6x | 4,900,000 | How Safe are Short Links?
+  - 0-3s: you need to stop clicking on shorten links you've seen them before links like
+  - 0-8s: you need to stop clicking on shorten links you've seen them before links like this or this or this these bitly links tiny URL they have a big problem you won't know where
+- 35.1x | 4,700,000 | This OS doesn't care if you get hacked...
+  - 0-3s: cubes is the most secure operating system in the world
+  - 0-8s: cubes is the most secure operating system in the world this is cubes OS used by the most paranoid people in our society to protect themselves from being SPI
+- 30.6x | 4,100,000 | Do you know this Gmail hack??
+  - 0-3s: I bet you didn't know this Gmail hack and it has to do with Spam emails
+  - 0-8s: I bet you didn't know this Gmail hack and it has to do with Spam emails so you you give your email to companies all the time right like pretty much anytime you sign up for something and
+- 26.1x | 3,500,000 | get past paywalls for FREE!!
+  - 0-3s: here's how you get past any paywall for free now you don't have to be some
+  - 0-8s: here's how you get past any paywall for free now you don't have to be some expert hacker to figure this out it's actually really easy okay so here I am scrolling through this website dang it paywall
+- 17.2x | 2,300,000 | 2TB of RAM in one AI Supercomputer...
+  - 0-3s: This is an AI supercomputer with 2 terb
+  - 0-8s: This is an AI supercomputer with 2 terb of RAM. Oh, this can run any AI model you can think of. Go ahead, name
+- 12.7x | 1,700,000 | I Accidentally Turned Claude Into a Hacker...
+  - 0-3s: Um, I accidentally turned Claw Desktop into a hacker. Watch
+  - 0-8s: Um, I accidentally turned Claw Desktop into a hacker. Watch this. I downloaded Docker Desktop and I enabled this new thing called the MCP toolkit. MCP
+
+## mkbhd (median 5,200,000 views)
+- 9.2x | 48,000,000 | This TECH Knife is Insane!
+  - 0-3s: That is It's So, this
+  - 0-8s: That is It's So, this This is the world's first ultrasonic chef's knife, and I had
+- 8.3x | 43,000,000 | The World's Largest iPhone Has a Secret...
+  - 0-3s: all right so this is an iPhone 14 plus pretty big phone but how big do you think
+  - 0-8s: all right so this is an iPhone 14 plus pretty big phone but how big do you think the biggest iPhone in the world is so I wasn't expecting this but YouTuber Matthew
+- 6.7x | 35,000,000 | USB-C ALL the things!
+  - 0-3s: Okay, I didn't know this was real. So, I opened this flashlight
+  - 0-8s: Okay, I didn't know this was real. So, I opened this flashlight and inside I found this rechargeable AA battery,
+- 6.3x | 33,000,000 | This Airless Basketball is 3D Printed!
+  - 0-3s: so you might have heard about this this is Wilson's new airless
+  - 0-8s: so you might have heard about this this is Wilson's new airless basketball prototype it is 3D printed and the number one question everyone wants to know is
+- 5.6x | 29,000,000 | This Product Shouldn't Exist
+  - 0-3s: okay so I actually got this recently this is uh it came too late for
+  - 0-8s: okay so I actually got this recently this is uh it came too late for the video but I was saying yes to everything and this is one of the things that showed up this is a Magic Mouse
+- 5.2x | 27,000,000 | This is not normal
+  - 0-3s: So, I took this phone out of my bag the other day, and it's just covered
+  - 0-8s: So, I took this phone out of my bag the other day, and it's just covered in scratches, and I was very sad. And then, I
+- 5.2x | 27,000,000 | Taking 1000 Steps In Every Smartwatch!
+  - 0-3s: I'm curious how accurate the step counters are
+  - 0-8s: I'm curious how accurate the step counters are for various smart watches and so in order to test them I'm just going to wear them all at once
+- 4.4x | 23,000,000 | Google Hits Back at iMessage!
+  - 0-3s: so Google just flipped the tables on the iPhone a little
+  - 0-8s: so Google just flipped the tables on the iPhone a little bit in the ongoing blue bubbles versus green bubbles Saga so up until this
+
+## veritasium (median 4,600,000 views)
+- 13.9x | 64,000,000 | Can you swim in shade balls?
+  - 0-3s: I've purchased 10,000 shade balls to try to swim in. Now,
+  - 0-8s: I've purchased 10,000 shade balls to try to swim in. Now, there is a scientific and safe way to test this, which would be to go in the shallow end, but I'm going
+- 13.7x | 63,000,000 | I waterproofed myself with aerogel!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 11.5x | 53,000,000 | Falling ladders - why does this happen?
+  - 0-3s: These two chain ladders were dropped at exactly the same time,
+  - 0-8s: These two chain ladders were dropped at exactly the same time,by Cornell Professor Andy Ruina.The one on the right remains in free-fall,but the one on the left will hit a table.
+- 11.3x | 52,000,000 | What happens if you cut the green rope?
+  - 0-3s: What will happen to this weight if you cut the green rope?
+  - 0-8s: What will happen to this weight if you cut the green rope? >> Where is this going to end up? Is it going to go up? Is it going to go going to go down? Or is it going to stay the same?
+- 9.3x | 43,000,000 | I call this the 'No, You Don't' Law
+  - 0-3s: I like to think of lens's law as the no you don't law
+  - 0-8s: I like to think of lens's law as the no you don't law because whatever you try to do nature acts to oppose you there you go if the plate is falling
+- 7.8x | 36,000,000 | How a slinky falls in slow motion #shorts
+  - 0-3s: If you drop a slinkydangling under its own weight,
+  - 0-8s: If you drop a slinkydangling under its own weight,the bottom won't start fallinguntil the whole slinky has collapsed.This is because
+- 7.2x | 33,000,000 | The real science of black holes
+  - 0-3s: you can never see anything enter a black
+  - 0-8s: you can never see anything enter a black hole imagine you trap your Nemesis in a rocket ship and blast him
+- 6.7x | 31,000,000 | Why we put spiders on soccer balls
+  - 0-3s: The theory is simple. You show the spider a screen
+  - 0-8s: The theory is simple. You show the spider a screen with a moving shape that differs from the background in color but not in brightness.
+
+## matthew_berman (median 20,000 views)
+- 7.8x | 155,000 | Claude got attacked
+  - 0-3s: Anthropic just sent a letter to the US government saying
+  - 0-8s: Anthropic just sent a letter to the US government saying Alibaba, the Chinese company, has executed the largest distillation
+- 6.8x | 136,000 | New BEST AI Memory System
+  - 0-3s: Milla Jovovich has apparently got into agentic
+  - 0-8s: Milla Jovovich has apparently got into agentic engineering. Leeloo Dallas multipass. >> That Milla Jovovich. Here's Milla Jovovich's
+- 6.5x | 130,000 | AI Is Recreating Photoshop and Other Adobe Apps
+  - 0-3s: Turns out you might never pay for software again. People are stealing
+  - 0-8s: Turns out you might never pay for software again. People are stealing software and giving it away for free. And the crazy part is it's completely legal. Here's the
+- 6.4x | 128,000 | GPT 5.6 is officially BANNED
+  - 0-3s: The Trump administration just asked OpenAI to stagger
+  - 0-8s: The Trump administration just asked OpenAI to stagger the release of their upcoming GPT 5.6 model. I've been talking about this for
+- 6.1x | 122,000 | What GPT-6 Astra Can Do
+  - 0-3s: Best model I have ever used. Here
+  - 0-8s: Best model I have ever used. Here are four things that you should do with it right now. Create incredible games.
+- 5.7x | 113,000 | What People Are Building With Jev Is Incredible
+  - 0-3s: Jev might be the most important AI to come out since ChatGPT.
+  - 0-8s: Jev might be the most important AI to come out since ChatGPT. It is the fastest AI on the planet, 200 times faster than anything else you've used. This guy rebuilt
+- 4.7x | 94,000 | OpenAI Employee Arrested Over Recording Device
+  - 0-3s: All right, this is straight out of a movie. An OpenAI employee was just
+  - 0-8s: All right, this is straight out of a movie. An OpenAI employee was just arrested by the FBI for planting a sophisticated recording device in the OpenAI
+- 4.6x | 92,000 | A Simulated Fruit Fly Is Learning to Drive
+  - 0-3s: This guy is literally teaching a fly to drive a car.
+  - 0-8s: This guy is literally teaching a fly to drive a car. Just about a week ago, Google announced that it had fully mapped the fruit fly's full brain.
+
+## aiadvantage (median 6,450 views)
+- 44.7x | 288,000 | New Grok Companions are Wild
+  - 0-3s: So, this was a release that gathered a lot of attention on the internet. It's
+  - 0-8s: So, this was a release that gathered a lot of attention on the internet. It's Grock Companions. What is an AI companion? Well, check out my iPhone right here. You can meet Annie
+- 16.7x | 108,000 | Gemini 3 is Ridiculously Good at Web Design! 🤯
+  - 0-3s: Web designers are going crazier with the new Google release. The biggest
+  - 0-8s: Web designers are going crazier with the new Google release. The biggest trend that people talk about is it generating crazy good websites. I give it a first try and this is what I got. So,
+- 16.3x | 105,000 | GPT-6 Astra is Unbelievable
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 13.0x | 84,000 | ChatGPT Agent is a HUGE Upgrade!
+  - 0-3s: We have a banger for you today. We're going to launch chatt agent.
+  - 0-8s: We have a banger for you today. We're going to launch chatt agent. >> And what does this agent do? Well, it combines two agentic products that chatt had plus a few more
+- 6.2x | 40,000 | GPT-6 Astra Can Edit Better Than You Can
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.6x | 36,000 | ChatGPT Dots Explained in 1 Minute
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.3x | 34,000 | GPT-6 Astra Creates Magic in Blender
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.0x | 26,000 | New Google Platform to Learn Any AI Skill!
+  - 0-3s: If you want to learn about AI from Google for free, they just
+  - 0-8s: If you want to learn about AI from Google for free, they just built that. It's called skills.google and you can try today. And this is brand new, but basically it's a
+
+## mreflow (median 16,000 views)
+- 137.5x | 2,200,000 | ANOTHER Flying Car? (Not Tesla / Not AI)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 62.5x | 1,000,000 | Shopping Online Is About To Change Forever
+  - 0-3s: There's this new word you're going to hear a lot this year. It's called
+  - 0-8s: There's this new word you're going to hear a lot this year. It's called agentic commerce. The basic idea is that instead of endlessly searching through websites
+- 21.1x | 338,000 | Midjourney Built What?!?
+  - 0-3s: The company famous for turning text to the AI images just built
+  - 0-8s: The company famous for turning text to the AI images just built this. A machine that scans your entire body in 60 seconds and can detect details finer
+- 10.9x | 175,000 | This Tesla Actually Flies (NOT AI)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 10.0x | 160,000 | Personal Body Guard Robot - What could go wrong?
+  - 0-3s: All right, this is the craziest thing I've seen today. This is
+  - 0-8s: All right, this is the craziest thing I've seen today. This is the Unitree H2X Kung Fu Legend robot. And the footage you're seeing
+- 7.3x | 117,000 | Viral Post Embarrassingly Exposes AI Haters 💀
+  - 0-3s: So, this account, put this image up on X and said,
+  - 0-8s: So, this account, put this image up on X and said, "I just generated an image in the style of a Monet painting using AI. Please describe in as much
+- 6.0x | 96,000 | This Pyramid Could Be Your Next Intern
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.6x | 89,000 | Codex Can Now "Copy" Your Tasks
+  - 0-3s: Open AI rolled out record and replay. You can call
+  - 0-8s: Open AI rolled out record and replay. You can call upon this record and replay. They will record a video of you doing something on your computer,
+
+## zackdfilms (median 8,950,000 views)
+- 8.5x | 76,000,000 | How Electrical Outlets Work 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.6x | 50,000,000 | Why Dobermans Have Cropped Ears 😞
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.6x | 41,000,000 | How They Filmed An Invisible Man In Snow 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.6x | 41,000,000 | How To Trick The Seeker In Hide And Seek 😏
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.8x | 34,000,000 | How Mr. Potato Head Was Invented 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.1x | 28,000,000 | Can You Solve The Missing Dollar Riddle? 🤨
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.9x | 26,000,000 | What If Humans Had Hummingbird Hearts 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.7x | 24,000,000 | The Last Doomsday Bunker 😟 (fiction)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## kurzgesagt (median 2,700,000 views)
+- 7.4x | 20,000,000 | The Deadly Power of a Coin-Sized Black Hole
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 7.0x | 19,000,000 | How to Cut a Sandwich Perfectly - With Science
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.2x | 14,000,000 | Something in Your Kitchen Emits Antimatter
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.2x | 14,000,000 | How You Can Live Forever... Maybe.
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.8x | 13,000,000 | How Tiny Can a Black Hole Be?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.8x | 13,000,000 | Earth as a Cube - What Would It Look Like?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.4x | 12,000,000 | Let's Make Earth Twice as Large!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.4x | 12,000,000 | How do Lasers Work?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## TEDEd (median 128,500 views)
+- 4.4x | 561,000 | Would you take the road less traveled? #shorts
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.9x | 378,000 | 3 things you may not know about the Declaration of Independence #shorts
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.2x | 282,000 | Do you ever feel isolated amongst your peers? #shorts
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.8x | 236,000 | What is Juneteenth, and why is it important? #shorts #juneteenth
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.8x | 233,000 | TED-Ed's top 10 animations of 2022! #shorts
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.5x | 199,000 | Why isn't Hisako Koyama more famous? #shorts
+  - 0-3s: foreign
+  - 0-8s: foreign 1944 an amateur astronomer pointed a telescope toward the
+- 1.5x | 195,000 | Are we all just players in the game of life? #shorts
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.4x | 179,000 | Changing the future, one student voice at a time #shorts
+  - 0-3s: I learned about Ted through my son and I researched
+  - 0-8s: I learned about Ted through my son and I researched about Ted Ed clubs after that and when I saw the impact
+
+## TheInfographicsShow (median 191,000 views)
+- 15.2x | 2,900,000 | What Happens When You Are Shot
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 15.2x | 2,900,000 | When Russia Will Lose All of Its Top Soldiers #war
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 13.1x | 2,500,000 | How Soldiers Storm a Trench
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 9.4x | 1,800,000 | Why the Russian Military Switched to the AK-12
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 9.4x | 1,800,000 | How Taiwan Manages with Low Military Spending
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 8.9x | 1,700,000 | What is the Freedom of Russia Legion?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 8.9x | 1,700,000 | These Countries Will Be Absolutely Destroyed During WW3
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 8.4x | 1,600,000 | Taiwan's Plan for War Against China #war
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## MarkRober (median 53,000,000 views)
+- 28.3x | 1,500,000,000 | I NEED 1 MORE SUBSCRIBER!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 12.7x | 674,000,000 | I NEED ONE MORE SUBSCRIBER!!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 12.0x | 638,000,000 | This Slinky Can Walk Forever!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 11.7x | 619,000,000 | World's Largest Jello Pool
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.9x | 367,000,000 | 3 Levels of Elephant Toothpaste
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.3x | 332,000,000 | Turning An Egg Into A Bouncy Ball
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.1x | 322,000,000 | Jelly Bean Guessing Game HACK
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.5x | 292,000,000 | Turtles or Snakes- Which Do Cars Swerve to Hit More?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## DougDoug (median 1,600,000 views)
+- 3.3x | 5,300,000 | i almost won a film festival
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.1x | 5,000,000 | My Twitch Chat got divorced (and re-married)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.6x | 4,100,000 | selling my ashes to twitch chat
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.4x | 3,900,000 | Twitch Chat learns the Queen's Gambit
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.4x | 3,900,000 | DougDoug buys groceries for Twitch Chat
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.2x | 3,500,000 | I built jerma a casino (he lost everything)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.6x | 2,600,000 | Twitch Chat, please stop dying
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.2x | 2,000,000 | breaking into my roommates room to do this sponsorship
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+

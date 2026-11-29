@@ -1,0 +1,30 @@
+{
+ "id": "NmS3m0OG-Ug",
+ "label": "severance",
+ "channel": "extraweg.",
+ "seconds": 86.4,
+ "fps": 23.98,
+ "shots": 17,
+ "cuts_per_min": 11.1,
+ "shot_median_s": 4.46,
+ "shot_p10_s": 1.56,
+ "shot_p90_s": 9.86,
+ "shot_longest_s": 11.3,
+ "first15_shot_median_s": 3.65,
+ "still_share": 0.42,
+ "longest_hold_s": 9.2,
+ "holds_over_1s": 6,
+ "motion_mean": 2.91,
+ "moves_measured": 14,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.36,
+  "middle peak (ease in and out)": 0.14,
+  "late peak (speeds up)": 0.36,
+  "flat (linear)": 0.14
+ },
+ "bpm_est": 129.2,
+ "beat_strength": 0.831,
+ "cut_on_beat_lift": 1.04,
+ "cut_on_beat_share": 0.31,
+ "cut_on_beat_chance": 0.3
+}

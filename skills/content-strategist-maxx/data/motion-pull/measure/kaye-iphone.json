@@ -1,0 +1,30 @@
+{
+ "id": "gDfP1dIIDYw",
+ "label": "kaye-iphone",
+ "channel": "kaye.creatives",
+ "seconds": 1719.5,
+ "fps": 29.97,
+ "shots": 293,
+ "cuts_per_min": 10.2,
+ "shot_median_s": 3.97,
+ "shot_p10_s": 1.15,
+ "shot_p90_s": 13.01,
+ "shot_longest_s": 55.0,
+ "first15_shot_median_s": 3.67,
+ "still_share": 0.72,
+ "longest_hold_s": 24.4,
+ "holds_over_1s": 277,
+ "motion_mean": 0.93,
+ "moves_measured": 232,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.32,
+  "middle peak (ease in and out)": 0.31,
+  "late peak (speeds up)": 0.18,
+  "flat (linear)": 0.18
+ },
+ "bpm_est": 172.3,
+ "beat_strength": 0.009,
+ "cut_on_beat_lift": 1.01,
+ "cut_on_beat_share": 0.4,
+ "cut_on_beat_chance": 0.4
+}

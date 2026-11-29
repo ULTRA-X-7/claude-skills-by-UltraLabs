@@ -1,0 +1,30 @@
+{
+ "id": "XPdE68g0N5k",
+ "label": "ordinaryfolk_bible",
+ "channel": "Ordinary Folk",
+ "seconds": 102.2,
+ "fps": 24.0,
+ "shots": 10,
+ "cuts_per_min": 5.3,
+ "shot_median_s": 4.5,
+ "shot_p10_s": 2.32,
+ "shot_p90_s": 19.53,
+ "shot_longest_s": 31.8,
+ "first15_shot_median_s": 15.92,
+ "still_share": 0.62,
+ "longest_hold_s": 15.7,
+ "holds_over_1s": 10,
+ "motion_mean": 0.75,
+ "moves_measured": 19,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.11,
+  "middle peak (ease in and out)": 0.11,
+  "late peak (speeds up)": 0.05,
+  "flat (linear)": 0.74
+ },
+ "bpm_est": 107.7,
+ "beat_strength": 0.762,
+ "cut_on_beat_lift": 0.44,
+ "cut_on_beat_share": 0.11,
+ "cut_on_beat_chance": 0.25
+}

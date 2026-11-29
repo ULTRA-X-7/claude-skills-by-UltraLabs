@@ -1,0 +1,266 @@
+## johnnyharris (median 3,400,000 views)
+- 5.0x | 17,000,000 | Why People Think The Government Killed JFK
+  - 0-3s: - The president's car is now turning
+  - 0-8s: - The president's car is now turningon to Elm Street in open limousine parade.(gunshot fires)
+- 4.1x | 14,000,000 | The "Deep State" Explained
+  - 0-3s: - If you want to seal the border, vote Trump.
+  - 0-8s: - If you want to seal the border, vote Trump.If you wanna restore law and orderin this country, vote Trump.
+- 3.8x | 13,000,000 | The REAL Reason McDonalds Ice Cream Machines Are Always Broken
+  - 0-3s: - Have you heard the conspiracyabout McDonald's, about their ice cream.
+  - 0-8s: - Have you heard the conspiracyabout McDonald's, about their ice cream.- What about it?(gentle upbeat music)
+- 3.2x | 11,000,000 | The Worst War You Never Learned About, Mapped
+  - 0-3s: - It's 1991 and the Soviet Union is fracturing.
+  - 0-8s: - It's 1991 and the Soviet Union is fracturing.And down here,another communist party is failing.
+- 3.2x | 11,000,000 | What happens if China invades Taiwan?
+  - 0-3s: (dramatic music)
+  - 0-8s: (dramatic music)- In the summer of 1995, China sent a bunch
+- 2.9x | 10,000,000 | Why Putin Feared Navalny
+  - 0-3s: - There is one guy in Russiathat Vladimir Putin, the president,
+  - 0-8s: - There is one guy in Russiathat Vladimir Putin, the president,fears more than anyone else.(indistinct chatter)
+- 2.8x | 9,600,000 | The REAL Reason Putin is Invading Ukraine
+  - 0-3s: - The Russian invasion of Ukraine.
+  - 0-8s: - The Russian invasion of Ukraine.- Momentum is building for a war between Ukraine and Russia.- Tensions between Russia and the West
+- 2.8x | 9,600,000 | Putin Will Lose, Here's Why
+  - 0-3s: (Putin speaking in Russian) (typewriter clacking)
+  - 0-8s: (Putin speaking in Russian) (typewriter clacking)(jet engines roaring)(bomb booming)
+- 2.8x | 9,600,000 | Why Switzerland Has 374,142 Bunkers (and likely more)
+  - 0-3s: (soldiers speaking foreign language)
+  - 0-8s: (soldiers speaking foreign language)(suspenseful music)- There are bunkerseverywhere in this country.
+- 2.6x | 9,000,000 | What we know about the UAPs seen by American Pilots
+  - 0-3s: (speech muffled by static)- Oh my gosh, dude.
+  - 0-8s: (speech muffled by static)- Oh my gosh, dude.(suspenseful music)- It's November 14th, 2004,
+- 2.6x | 9,000,000 | NFTs, Explained
+  - 0-3s: - Now to the latest trend that's sweeping the internet.- So called NFT.
+  - 0-8s: - Now to the latest trend that's sweeping the internet.- So called NFT.- They're now selling for huge bucks.69 million dollars.- So what's behind this latest craze?
+- 2.5x | 8,600,000 | The Problem With Elon Musk
+  - 0-3s: (soft music)- I mean, my mind is a storm.
+  - 0-8s: (soft music)- I mean, my mind is a storm.I don't think most people would wanna be me.They may think they would wanna be me,but they don't, they don't know.
+
+## Vox (median 73,000 views)
+- 35.6x | 2,600,000 | How do you bring the FIFA World Cup™ to the world?
+  - 0-3s: For 5 billion fans,
+  - 0-8s: For 5 billion fans, this is more than a game. 2026 is set to be the biggest FIFA
+- 20.5x | 1,500,000 | How a Super El Niño affects the global climate
+  - 0-3s: Strange things are happening around the Pacific Ocean right now. A 10-foot great white shark
+  - 0-8s: Strange things are happening around the Pacific Ocean right now. A 10-foot great white shark spotted dangerously close to a group of children swimming north of Los Angeles. Hundreds of hungry
+- 13.7x | 1,000,000 | Can there ever really be "one China"?
+  - 0-3s: Take a look at Taiwan's passport covers through the years. You'll
+  - 0-8s: Take a look at Taiwan's passport covers through the years. You'll notice that in the first few iterations, the words Taiwan never actually appears on the passport cover.
+- 11.2x | 816,000 | The House of Representatives is too small. Here is one way to fix it.
+  - 0-3s: 435. That's how many people are
+  - 0-8s: 435. That's how many people are in the House of Representatives, the lower chamber of the legislative branch of the United States government.
+- 9.3x | 676,000 | Iran's strongest weapon
+  - 0-3s: Since the US and Israel launched strikes on Iran in February,
+  - 0-8s: Since the US and Israel launched strikes on Iran in February, the Strait of Hormuz has become the flashpoint of the regional conflict in the Middle East.
+- 9.0x | 655,000 | 2025, in 8 minutes
+  - 0-3s: 2025 was welcomed with a bang.
+  - 0-8s: 2025 was welcomed with a bang.Golden age of America begins right now.President Trump is the father of our movement.
+- 8.8x | 642,000 | Hegseth's holy war
+  - 0-3s: Pete Hegseth's "Holy War"It's a phrase I've been seeing around a lot
+  - 0-8s: Pete Hegseth's "Holy War"It's a phrase I've been seeing around a lotever since the start of the war in Iranwhich really got my attention.
+- 8.7x | 635,000 | Why Nevada has so many ghost towns
+  - 0-3s: We lost.Okay, so we should be close.
+  - 0-8s: We lost.Okay, so we should be close.We've been driving for about four hours.It's.
+- 8.6x | 629,000 | Why LA will never get a Mayor Zohran Mamdani
+  - 0-3s: Mayors have been taking center stage in the national spotlight
+  - 0-8s: Mayors have been taking center stage in the national spotlight lately, especially after the election of Zohran Mamdani in New York. In his first 6 months
+- 8.2x | 599,000 | How Finland defeated fascism
+  - 0-3s: In the 1930s, a far right group in Finland captured this man,
+  - 0-8s: In the 1930s, a far right group in Finland captured this man,their former president, and took him and his wife from Helsinki to Joensuu,
+- 7.3x | 534,000 | What was immigration like before ICE?
+  - 0-3s: So I noticed something interesting on the history page of ICE'S website. Right here
+  - 0-8s: So I noticed something interesting on the history page of ICE'S website. Right hereit says "despite US Immigration and Custom Enforcement's
+- 7.0x | 512,000 | Creatine, debunked
+  - 0-3s: If you're even a little tappedinto the wellness algorithm, there's one supplement you can't escape:
+  - 0-8s: If you're even a little tappedinto the wellness algorithm, there's one supplement you can't escape:Creatine.Creatine.Creatine.For decades,
+
+## aliabdaal (median 363,000 views)
+- 10.2x | 3,700,000 | How To Actually Achieve Your Goals in 2026 (Evidence-Based)
+  - 0-3s: in this video we're going to talk about five pretty easy evidence-based
+  - 0-8s: in this video we're going to talk about five pretty easy evidence-based things you can do to massively increase the chances that you're actually going to achieve your goals now obviously when
+- 8.8x | 3,200,000 | How to Study for Exams - An Evidence-Based Masterclass
+  - 0-3s: so if there's one thing that can completely transform our experience
+  - 0-8s: so if there's one thing that can completely transform our experience of school or college or university it's knowing how to effectively and productively study for our
+- 8.8x | 3,200,000 | 6 Side Hustles Students Can Start in 2026
+  - 0-3s: in this video I want to break down six side hustle ideas
+  - 0-8s: in this video I want to break down six side hustle ideas for students although I'm hoping these will apply even if you're not a student but before we go there I want to do my usual philosophizing
+- 7.4x | 2,700,000 | My honest advice to someone who wants financial freedom
+  - 0-3s: okay so the other day I was sitting across from someone
+  - 0-8s: okay so the other day I was sitting across from someone over dinner and this is a dude who was in his 30s and he was working as a school teacher and he
+- 6.3x | 2,300,000 | Change Your Life by Journalling in 2026
+  - 0-3s: hey friends welcome back to the channel so if there is one single habit
+  - 0-8s: hey friends welcome back to the channel so if there is one single habit that's most changed my life that habit is journaling I've been journaling pretty consistently since like 2015 and
+- 6.1x | 2,200,000 | If I Wanted to Be a Millionaire Before 30, I'd Do This
+  - 0-3s: hey friends welcome back to the channel so I made my first million at the age of
+  - 0-8s: hey friends welcome back to the channel so I made my first million at the age of 26 but if I'd followed the advice that I'm going to share in this video I probably would have gotten there a lot sooner and so these are
+- 5.2x | 1,900,000 | 9 Things I Wish I Knew When I Started YouTube
+  - 0-3s: all right item number one is that no one cares about your
+  - 0-8s: all right item number one is that no one cares about your videos this is two categories of people do not care number one your friends and family do not care and number
+- 5.0x | 1,800,000 | How to Make Next Year The Best Year of Your Life
+  - 0-3s: Hey friends, welcome back to the channel. So what does it mean to make a given year
+  - 0-8s: Hey friends, welcome back to the channel. So what does it mean to make a given year the best year of your life? And I think it's kind of three things. Firstly, it's that we are making
+- 5.0x | 1,800,000 | How to Stop Wasting Your Life (Avoid These 5 Things)
+  - 0-3s: hey friends welcome back to the channel if you're new here my name is Ali I'm a doctor
+  - 0-8s: hey friends welcome back to the channel if you're new here my name is Ali I'm a doctor turned entrepreneur and the author of this book Feelgood productivity which is about how to do more of what matters
+- 4.7x | 1,700,000 | Success Is Hard Until You Build Systems Like This
+  - 0-3s: This video is all about how you can achieve more success
+  - 0-8s: This video is all about how you can achieve more success in your personal or professional life by building systems. So, we're going to talk about the philosophy of this,
+- 4.4x | 1,600,000 | 5 High Income Skills for Students to Learn in 2026
+  - 0-3s: okay so over the last 12 years since I first became a student I learned
+  - 0-8s: okay so over the last 12 years since I first became a student I learned loads of high income skills that have helped me personally make millions of dollars on the internet while I was at University
+- 3.9x | 1,400,000 | How to Be Effortlessly Disciplined: 5 Mindset Shifts
+  - 0-3s: I'm able to begin a task and complete it regardless
+  - 0-8s: I'm able to begin a task and complete it regardless of boredom or distractions on a scale from 1 to 10 how much do you agree with that statement
+
+## ThinkSchool (median 762,000 views)
+- 7.2x | 5,500,000 | $15 Trillion Money-Making Machine / How BlackRock Became Too Powerful to Ignore
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.0x | 3,800,000 | Saudi's Dream Turned Into a Nightmare / How Billions Were Spent Chasing an Impossible City
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.7x | 3,600,000 | The Dirty AI lie : How the GREATEST bet in human history started to crack in June 2026?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.7x | 2,800,000 | India's Biggest Economic Threat / Why Jaishankar Is Warning Every Indian About the 4F Crisis?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.1x | 2,400,000 | 12 Years of BJP: Progress or Propaganda? / India's Rise Comes at What Cost?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.0x | 2,300,000 | Elon Musk & Dario's Final Warning / Why the AI Race Is Getting Dangerously Out of Control?
+  - 0-3s: And it could be by greater than 10% chance
+  - 0-8s: And it could be by greater than 10% chance that it kills us all by the end of the decade. Are they right? >> Absolutely.
+- 3.0x | 2,300,000 | How to SELL ANYTHING to ANYONE? / The Cold Calling Masterclass / Saad Khaja
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.9x | 2,200,000 | BYD's Rise: How China Built the World's EV Giant / Business Case Study
+  - 0-3s: (no speech or no captions)
+  - 0-8s: There's competitors now ramping up and as you're familiar with BYD, which is also on the West Coast.
+- 2.9x | 2,200,000 | Democracy Is Being Manipulated? / Why India's Voter List Has Triggered Nationwide Protests?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.8x | 2,100,000 | Strange Fall of Oracle / How a $300 Billion AI Deal Changed Everything?
+  - 0-3s: I mean, Oracles is a great business, but I don't think
+  - 0-8s: I mean, Oracles is a great business, but I don't think I understand exactly where the Oracle is going.
+- 2.6x | 2,000,000 | Trump's Midterm Election Defeat? How OpenAI and Anthropic Are Fighting to Shape the Future of AI
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.6x | 2,000,000 | INSANE Rise of BMW: The Blind Billionaire's Bet That Beat Mercedes
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## veritasium (median 11,000,000 views)
+- 10.2x | 112,000,000 | Why Are 96,000,000 Black Balls on This Reservoir?
+  - 0-3s: (shade balls rolling)
+  - 0-8s: (shade balls rolling)- These are shade balls.They're being dumped into this water reservoir
+- 7.4x | 81,000,000 | These are the asteroids to worry about
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.0x | 66,000,000 | The Closest Thing We Have to Alien Technology
+  - 0-3s: - This is a microchip.When you zoom in, you find a nanoscopic computing city,
+  - 0-8s: - This is a microchip.When you zoom in, you find a nanoscopic computing city,skyscrapers hundreds of layers tallwith hundreds of kilometers of wires connecting everything.
+- 5.7x | 63,000,000 | World's Lightest Solid!
+  - 0-3s: This is aerogel. The world's lightest, that is least dense, solid.
+  - 0-8s: This is aerogel. The world's lightest, that is least dense, solid.This piece has a mass of just 1.22 grams.
+- 5.2x | 57,000,000 | Why It Was Almost Impossible to Make the Blue LED
+  - 0-3s: - LEDs don't get their color from their plastic covers.
+  - 0-8s: - LEDs don't get their color from their plastic covers.And you can see that because here is a transparent LEDthat also glows the same red color.
+- 4.2x | 46,000,000 | Inside The Navy's Indoor Ocean
+  - 0-3s: I'm here at the Navy's Indoor Ocean at Carderock.
+  - 0-8s: I'm here at the Navy's Indoor Ocean at Carderock.This is the biggest wave pool in the worldand they can make all kinds of different waves
+- 4.2x | 46,000,000 | The Simplest Math Problem No One Can Solve - Collatz Conjecture
+  - 0-3s: - This is the most dangerous problem in mathematics,
+  - 0-8s: - This is the most dangerous problem in mathematics,one that young mathematicians are warnednot to waste their time on.
+- 3.9x | 43,000,000 | The Man Who Accidentally Killed The Most People In History
+  - 0-3s: One single scientist created three inventions
+  - 0-8s: One single scientist created three inventionsthat accidentally caused the deaths of millions of people,including himself.
+- 3.6x | 40,000,000 | I Waterproofed Myself With Aerogel!
+  - 0-3s: I feel confidentYou're confident that I am NOT gonna be damaged?
+  - 0-8s: I feel confidentYou're confident that I am NOT gonna be damaged?not permanentlyokaylet me back up for a moment. I want to talk about the properties of aerogel
+- 3.5x | 38,000,000 | How An Infinite Hotel Ran Out Of Room
+  - 0-3s: - Imagine there's a hotel with infinite rooms.
+  - 0-8s: - Imagine there's a hotel with infinite rooms.They're numbered one, two, three, four, and so on forever.
+- 3.5x | 38,000,000 | White holes and wormholes are probably real. Here's why.
+  - 0-3s: - You can never see anything enter a black hole.
+  - 0-8s: - You can never see anything enter a black hole.(bell dings)Imagine you trap your nemesis in a rocket shipand blast him off towards a black hole.
+- 3.4x | 37,000,000 | How One Company Secretly Poisoned The Planet
+  - 0-3s: In 1929 in Chicago,people kept mysteriously dying inside their homes.
+  - 0-8s: In 1929 in Chicago,people kept mysteriously dying inside their homes.It took 15 deaths for the authorities to realize
+
+## fern-tv (median 4,200,000 views)
+- 5.2x | 22,000,000 | Mapping the Trump Shooting
+  - 0-3s: it's the 13th
+  - 0-8s: it's the 13th of July in Butler Pennsylvania former US president Donald Trump speaks
+- 4.8x | 20,000,000 | The Kids Who Hacked The CIA
+  - 0-3s: It's October 2015,
+  - 0-8s: It's October 2015, a chilly day in autumn. John Brennan receives a weird phone call. It seems to
+- 3.8x | 16,000,000 | The Hunt for the King of the Dark Web
+  - 0-3s: On the morning of July 5th, 2017,
+  - 0-8s: On the morning of July 5th, 2017,a man sits in front of his laptopin his villa in Bangkok.Onlinehe is only known under a pseudonym:
+- 3.6x | 15,000,000 | How an FBI Agent Infiltrated the KKK
+  - 0-3s: If there's any snitches in
+  - 0-8s: If there's any snitches in the group, we kill the snitches and they fire shots out of a gun. Boom. Boom. And everybody's
+- 3.1x | 13,000,000 | The Hunt for America's Smartest Killer
+  - 0-3s: My
+  - 0-8s: My motive for doing what I am going to do is simply personal revenge.
+- 2.9x | 12,000,000 | The Only Nazi Hitler Feared
+  - 0-3s: These
+  - 0-8s: These two soldiers are on an important mission. Above them,
+- 2.6x | 11,000,000 | The Biggest Nuke in History
+  - 0-3s: this is little boy
+  - 0-8s: this is little boy the atomic bomb that devastated Hiroshima this is the hbomb Castle
+- 2.6x | 11,000,000 | The Most Disgusting Influencer Campaign of 2026
+  - 0-3s: This video is made possible by Shopify.
+  - 0-8s: This video is made possible by Shopify. Around mid-2025, a certain type of video starts appearing on social media.
+- 2.6x | 11,000,000 | The Kids Who Hacked Xbox
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.6x | 11,000,000 | The Death of Educational Content on YouTube
+  - 0-3s: There's this brilliant KFC ad.
+  - 0-8s: There's this brilliant KFC ad. >> Welcome to Chicken Town. Home of the imitators.
+- 2.4x | 9,900,000 | The Hunt for America's Deadliest Hitman
+  - 0-3s: (no speech or no captions)
+  - 0-8s: It's 1978.Jose is 16 years old.He lives with his family on a ranch
+- 2.3x | 9,600,000 | The Hunt for El Chapo
+  - 0-3s: (no speech or no captions)
+  - 0-8s: This is the most heavily guarded prison in Mexico. Tall mesh fences,
+
+## CleoAbram (median 2,100,000 views)
+- 6.2x | 13,000,000 | What If You Just Keep Digging?
+  - 0-3s: If you've ever thought, "what if I just dug a really really deep hole?", that's what the
+  - 0-8s: If you've ever thought, "what if I just dug a really really deep hole?", that's what theUSSR did right here! That hole is deeper than the deepest part of the ocean. It's deeper than Mount
+- 5.2x | 11,000,000 | The Shoe That Broke Running
+  - 0-3s: I'm wearing the real Team USA Olympic uniforms with one of the world's fastest super shoes and
+  - 0-8s: I'm wearing the real Team USA Olympic uniforms with one of the world's fastest super shoes and we're going to cut it in half because what's inside this shoe is part of a huge debate
+- 4.8x | 10,000,000 | The Sun Is Weirder Than You Think
+  - 0-3s: If you dove into the Sun... the first layer you'd hit is hot enough to make diamonds boil. If you
+  - 0-8s: If you dove into the Sun... the first layer you'd hit is hot enough to make diamonds boil. If you
+- 4.8x | 10,000,000 | What's Hidden Under Antarctica?
+  - 0-3s: Ready?
+  - 0-8s: Ready?When you fly over Antarctica
+- 4.5x | 9,400,000 | Formula 1 Cars, Explained with Max Verstappen
+  - 0-3s: "Speeding and..." "All lined up..."
+  - 0-8s: "Speeding and..." "All lined up...""Brand new season!""Brand new tour for Formula 1..."I'm looking at the brand new car for the number one team for the world's most popular
+- 4.0x | 8,500,000 | Something's Happening to the Ozone Hole
+  - 0-3s: Ready?!
+  - 0-8s: Ready?!I'm scaling a glacier right now to show you a view that most people can never see of a
+- 4.0x | 8,500,000 | Dinosaurs Were Weirder Than We Thought
+  - 0-3s: That right there is the TOE bone from a BABY
+  - 0-8s: That right there is the TOE bone from a BABYdinosaur! And I'm holding it because I'm finally learning the truth about
+- 3.9x | 8,100,000 | What's Really Happening At CERN
+  - 0-3s: Okay ready? Right here on the border between France and Switzerland is the biggest science
+  - 0-8s: Okay ready? Right here on the border between France and Switzerland is the biggest scienceexperiment ever built. It's this huge tunnel over 100 m underground and 27 km long running under
+- 3.2x | 6,700,000 | The Future Mark Zuckerberg Is Trying To Build
+  - 0-3s: I'd love to start with these. 10 years of work right there. Someone on your team called these
+  - 0-8s: I'd love to start with these. 10 years of work right there. Someone on your team called these the real life Tony Stark glasses. Very hard to make each one of these... That makes me feel
+- 2.8x | 5,800,000 | The Real Reason We Should Revive Extinct Animals
+  - 0-3s: Look at this. This is rare footage from 1933.
+  - 0-8s: Look at this. This is rare footage from 1933. You see this dog looking animal pacing back and forth in a cage. That's a Tasmanian tiger.
+- 2.7x | 5,700,000 | How NVIDIA's Jensen Huang Wants to be Remembered
+  - 0-3s: At some point, you have to believe something. We've reinvented computing as we know it. What
+  - 0-8s: At some point, you have to believe something. We've reinvented computing as we know it. Whatis the vision for what you see coming next? We asked ourselves, if it can do this, how far can
+- 2.7x | 5,700,000 | The New Hunt for the Colossal Squid
+  - 0-3s: Ready? Inside
+  - 0-8s: Ready? Inside the stomach of a sperm whale, there's an alarming amount of colossal squid. And look at this thing, it's
+

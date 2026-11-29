@@ -1,0 +1,30 @@
+{
+ "id": "nr6qrQTv7QI",
+ "label": "replit-agent3",
+ "channel": "Replit",
+ "seconds": 139.0,
+ "fps": 23.98,
+ "shots": 45,
+ "cuts_per_min": 19.0,
+ "shot_median_s": 2.59,
+ "shot_p10_s": 1.12,
+ "shot_p90_s": 5.79,
+ "shot_longest_s": 9.4,
+ "first15_shot_median_s": 5.09,
+ "still_share": 0.5,
+ "longest_hold_s": 3.3,
+ "holds_over_1s": 29,
+ "motion_mean": 1.54,
+ "moves_measured": 47,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.32,
+  "middle peak (ease in and out)": 0.26,
+  "late peak (speeds up)": 0.28,
+  "flat (linear)": 0.15
+ },
+ "words_per_min": 147,
+ "phrase_starts": 87,
+ "cut_on_phrase_lift": 0.99,
+ "cut_on_phrase_share": 0.36,
+ "cut_on_phrase_chance": 0.37
+}

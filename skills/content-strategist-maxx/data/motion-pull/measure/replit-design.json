@@ -1,0 +1,30 @@
+{
+ "id": "aw_NlbKzVyY",
+ "label": "replit-design",
+ "channel": "Replit",
+ "seconds": 71.4,
+ "fps": 24.0,
+ "shots": 7,
+ "cuts_per_min": 5.0,
+ "shot_median_s": 6.12,
+ "shot_p10_s": 4.01,
+ "shot_p90_s": 19.07,
+ "shot_longest_s": 27.4,
+ "first15_shot_median_s": 16.77,
+ "still_share": 0.22,
+ "longest_hold_s": 1.2,
+ "holds_over_1s": 4,
+ "motion_mean": 3.89,
+ "moves_measured": 36,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.28,
+  "middle peak (ease in and out)": 0.44,
+  "late peak (speeds up)": 0.28,
+  "flat (linear)": 0.0
+ },
+ "bpm_est": 152.0,
+ "beat_strength": 0.445,
+ "cut_on_beat_lift": 0.47,
+ "cut_on_beat_share": 0.17,
+ "cut_on_beat_chance": 0.35
+}

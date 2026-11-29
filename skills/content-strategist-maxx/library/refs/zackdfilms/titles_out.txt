@@ -1,0 +1,23 @@
+Shorts 4216  channel median 14,000,000  top10% from 40,000,000  bottom25% under 8,600,000
+
+trait                      n       median  lift in top10% in bot25%
+real question mark ?     454   17,000,000  1.21       18%        9%
+EXPLAINED                208   17,000,000  1.21        8%        4%
+has (brackets)           341   16,000,000  1.14       13%        7%
+magic / tricks            58   16,000,000  1.14        3%        1%
+starts What              216   15,000,000  1.07        5%        4%
+'you/your'               517   15,000,000  1.07       14%       11%
+<=5 words               1514   15,000,000  1.07       47%       31%
+war / weapons            227   15,000,000  1.07        9%        5%
+animals                  324   15,000,000  1.07        9%        7%
+starts Why               486   14,000,000  1.00       10%       11%
+starts The/This          771   14,000,000  1.00       17%       18%
+has emoji               4209   14,000,000  1.00      100%      100%
+a number                 187   14,000,000  1.00        4%        4%
+body / medical           415   14,000,000  1.00       14%        9%
+food / brand             158   14,000,000  1.00        5%        4%
+starts How              1197   13,000,000  0.93       27%       30%
+ALL CAPS word            221   12,000,000  0.86        4%        7%
+history                   95   12,000,000  0.86        2%        3%
+
+words per title: median 6.0

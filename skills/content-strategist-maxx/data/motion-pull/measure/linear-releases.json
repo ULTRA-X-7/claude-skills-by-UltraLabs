@@ -1,0 +1,27 @@
+{
+ "id": "6dIwFoQ0eVg",
+ "label": "linear-releases",
+ "channel": "Linear",
+ "seconds": 30.0,
+ "fps": 30.0,
+ "shots": 2,
+ "cuts_per_min": 2.0,
+ "shot_median_s": 15.0,
+ "shot_p10_s": 9.61,
+ "shot_p90_s": 20.39,
+ "shot_longest_s": 21.7,
+ "first15_shot_median_s": 21.73,
+ "still_share": 0.85,
+ "longest_hold_s": 4.7,
+ "holds_over_1s": 8,
+ "motion_mean": 0.34,
+ "moves_measured": 0,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.0,
+  "middle peak (ease in and out)": 0.0,
+  "late peak (speeds up)": 0.0,
+  "flat (linear)": 0.0
+ },
+ "bpm_est": 112.3,
+ "beat_strength": 0.702
+}

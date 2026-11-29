@@ -1,0 +1,1202 @@
+[
+ {
+  "channel": "Fireship",
+  "id": "s9F8pu5KfyM",
+  "title": "Why do computers suck at math?",
+  "views": 8700000,
+  "x_median": 6.7,
+  "h3": "I always thought computers were better at math and people until I tried to add",
+  "h8": "I always thought computers were better at math and people until I tried to add 0.1 to 0.2 and got an answer of",
+  "h20": "I always thought computers were better at math and people until I tried to add 0.1 to 0.2 and got an answer of 0.34 what the hell JavaScript is just a toy language so I figured it was a bug and tried the same thing in Python but it also gave me the same wrong answer then I discovered that these languages aren't actually broken they just do"
+ },
+ {
+  "channel": "Fireship",
+  "id": "aXcuz6fn8_w",
+  "title": "the untold history of web development",
+  "views": 5200000,
+  "x_median": 4.0,
+  "h3": "1990 HTML is invented 94 CSS",
+  "h8": "1990 HTML is invented 94 CSS invented to fix HTML 95 JavaScript invented to fix HTML",
+  "h20": "1990 HTML is invented 94 CSS invented to fix HTML 95 JavaScript invented to fix HTML and CSS 06 jQuery invented to fix JavaScript 2010 angularjs invented to fix jQuery 2013 react invented to fix angularjs 2014 view invented to fix react and angular 2016"
+ },
+ {
+  "channel": "Fireship",
+  "id": "B1t4Fjlomi8",
+  "title": "Why do computers use RGB for colors, and not RBY?",
+  "views": 3600000,
+  "x_median": 2.8,
+  "h3": "in kindergarten they taught us that the primary colors were red blue",
+  "h8": "in kindergarten they taught us that the primary colors were red blue and yellow but that was a lie when you print something it starts with white paper then makes a bunch of little",
+  "h20": "in kindergarten they taught us that the primary colors were red blue and yellow but that was a lie when you print something it starts with white paper then makes a bunch of little dots using cyan magenta and yellow to create new colors by subtracting light from the reflective surface but computer screens are black and emit their own light thanks to the 23 year old isaac newton we know that combining red"
+ },
+ {
+  "channel": "Fireship",
+  "id": "8B20fRB78nA",
+  "title": "7 killer website features",
+  "views": 3300000,
+  "x_median": 2.5,
+  "h3": "every modern website needs seven features one legally",
+  "h8": "every modern website needs seven features one legally you need the user to accept cookies to exploit their privacy for advertisers provide multiple options",
+  "h20": "every modern website needs seven features one legally you need the user to accept cookies to exploit their privacy for advertisers provide multiple options to make this as confusing as possible two use the geolocation API to request their location so we know exactly where they live and where they're going three get permission for push notifications because who doesn't love getting unsolicited notifications from"
+ },
+ {
+  "channel": "Fireship",
+  "id": "Z8omJ59hNfY",
+  "title": "real eyes realize AI lies",
+  "views": 3000000,
+  "x_median": 2.3,
+  "h3": "I was in a virtual meeting yesterday and this dude would not stop making",
+  "h8": "I was in a virtual meeting yesterday and this dude would not stop making eye contact with me it was creepy but also fake he used nvidia's new eye contact AI",
+  "h20": "I was in a virtual meeting yesterday and this dude would not stop making eye contact with me it was creepy but also fake he used nvidia's new eye contact AI I was reading up about it on CNET then found out that chat GPT replaced human authors there months ago and nobody even noticed this made me depressed so I cuddled my mofflin artificial pet to get some fake emotional gratification I then went to my local Art"
+ },
+ {
+  "channel": "Fireship",
+  "id": "X8LglXSG53A",
+  "title": "how god programmed birds probably",
+  "views": 3000000,
+  "x_median": 2.3,
+  "h3": "just look at this block of birds it's so Majestic but how do they",
+  "h8": "just look at this block of birds it's so Majestic but how do they all fly together in unison like that it's not magic it's an algorithm built into nature and we can easily",
+  "h20": "just look at this block of birds it's so Majestic but how do they all fly together in unison like that it's not magic it's an algorithm built into nature and we can easily reproduce it in computers by programming three Simple Rules imagine we work for the government's top secret bird program but currently the birds fly around randomly so our algorithm needs a rule for separation that tells the bird not to run into"
+ },
+ {
+  "channel": "Fireship",
+  "id": "91IPJ6LFmto",
+  "title": "Uh oh… AI-search engine for developers has emerged",
+  "views": 3000000,
+  "x_median": 2.3,
+  "h3": "just as I predicted a few weeks ago a brand new search engine for developers",
+  "h8": "just as I predicted a few weeks ago a brand new search engine for developers has emerged if you ask chat EBT to write you a tutorial with the latest next JS version that dropped",
+  "h20": "just as I predicted a few weeks ago a brand new search engine for developers has emerged if you ask chat EBT to write you a tutorial with the latest next JS version that dropped last week it'll fail because of its training cutoff but this tool can get the job done perfectly because it pools all the latest documentation from the web while citing its sources and you can tailor it to give you a long-winded expert tutorial where it can size to the point answer"
+ },
+ {
+  "channel": "Fireship",
+  "id": "9BvBRXkJA58",
+  "title": "my code works… why?",
+  "views": 2800000,
+  "x_median": 2.2,
+  "h3": "so i'm coding along just fine then out of nowhere this error comes up",
+  "h8": "so i'm coding along just fine then out of nowhere this error comes up man i hate programming i know i should have written a test first but it's too late now i could try to fix my code",
+  "h20": "so i'm coding along just fine then out of nowhere this error comes up man i hate programming i know i should have written a test first but it's too late now i could try to fix my code but i have no idea what i'm doing let's just google it zero results this is bad really bad i could ask on stack overflow but i'll probably get downvoted into a deep depression maybe there's some kind of udemy course or a hundred second video about it maybe"
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "MlB-g4Ckf5I",
+  "title": "this old laptop is still insane",
+  "views": 43000000,
+  "x_median": 35.8,
+  "h3": "This old laptop is one of the most insane",
+  "h8": "This old laptop is one of the most insane builds that I have ever seen. While this 8-year-old laptop specs are nothing to be blown away over",
+  "h20": "This old laptop is one of the most insane builds that I have ever seen. While this 8-year-old laptop specs are nothing to be blown away over back then, this thing was a monster. 1080p 60 Hz screens were the norm. But you may have noticed, where the heck is the trackpad? Don't worry, they got you covered. This thing was so power hungry, it actually"
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "2I9Qk0sB68o",
+  "title": "I Spilled Liquid on my PC...now what?",
+  "views": 28000000,
+  "x_median": 23.3,
+  "h3": "OH, NO.",
+  "h8": "OH, NO. WHAT DO WHAT DO I DO? >> Shut down and unplug all the things. We need to get our power supply",
+  "h20": "OH, NO. WHAT DO WHAT DO I DO? >> Shut down and unplug all the things. We need to get our power supply unplugged. It's also imperative that I get to the CMOS battery on the motherboard as quickly as possible. As for the power supply, if there is any chance that liquid got in there, buy a new one. As you may know,"
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "1T0YWEi_C3Y",
+  "title": "USB Colors have meanings?",
+  "views": 17000000,
+  "x_median": 14.2,
+  "h3": "Did you know that the color of a USB port is commonly an indicator",
+  "h8": "Did you know that the color of a USB port is commonly an indicator of both its speed and features? White is for USB 1, which was introduced over 30",
+  "h20": "Did you know that the color of a USB port is commonly an indicator of both its speed and features? White is for USB 1, which was introduced over 30 years ago, enabling hot plug as well as the ability to connect a wide variety of different devices to one simple port, but it was pretty slow. And that's where black came in. That's USB 2, which can do up to 480 megabit"
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "WP3LKBHL8vQ",
+  "title": "Correct Way to Apply Thermal Paste",
+  "views": 15000000,
+  "x_median": 12.5,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "9uyS40FPbfs",
+  "title": "Dropping the Steam Controller INTENTIONALLY",
+  "views": 9900000,
+  "x_median": 8.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "F-ZM6yj9zKw",
+  "title": "first person to say hi gets free PC",
+  "views": 9400000,
+  "x_median": 7.8,
+  "h3": "First person who walks up and says hi, they get a computer. Take a little",
+  "h8": "First person who walks up and says hi, they get a computer. Take a little break. >> Yeah, probably. >> Here, you can carry it. >> Oh my god. >> What",
+  "h20": "First person who walks up and says hi, they get a computer. Take a little break. >> Yeah, probably. >> Here, you can carry it. >> Oh my god. >> What games do you play? >> Games too but FPS too low. >> I don't think that's going to be a problem anymore. Congratulations. >> Oh my god, thank you very much."
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "mL-CxvhJuRo",
+  "title": "cooling a pc with oil",
+  "views": 8300000,
+  "x_median": 6.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "LinusTechTips",
+  "id": "rDk_LsON3CM",
+  "title": "Linus Torvalds Accidentally Slams Elon Musk",
+  "views": 7600000,
+  "x_median": 6.3,
+  "h3": "It was a recent thing. Developers were asked to",
+  "h8": "It was a recent thing. Developers were asked to say how many lines of code they wrote, and if it wasn't enough, they were terminated. >> Anybody who thinks that's",
+  "h20": "It was a recent thing. Developers were asked to say how many lines of code they wrote, and if it wasn't enough, they were terminated. >> Anybody who thinks that's a valid metric is too stupid to work at a tech company. >> You do know who you just said that about, right? >> No. >> He was a prominent figure in the improved efficiency of the US government recently."
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "RsFOk-1meH0",
+  "title": "$1000 RC Cars vs Boats",
+  "views": 284000000,
+  "x_median": 36.2,
+  "h3": "$10 remote control boat versus $10 remote control car.",
+  "h8": "$10 remote control boat versus $10 remote control car. Let's go. Oh, car wins. $30 boat. Go.",
+  "h20": "$10 remote control boat versus $10 remote control car. Let's go. Oh, car wins. $30 boat. Go. Oh no. If the car loses, it's going to get dunked. Ah. $20 car. Go. No chance, mate. A $60 boat. Go. Oh, it's really tight. Technically boat touched"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "tNSjkqtwwnM",
+  "title": "5 Most Painful Alarm Clocks 😭",
+  "views": 108000000,
+  "x_median": 13.8,
+  "h3": "Five most painful alarm clocks in the world.",
+  "h8": "Five most painful alarm clocks in the world. Number five is the dumbbell alarm, which doesn't just get you out of bed, but you actually have to do 30 bicep curls",
+  "h20": "Five most painful alarm clocks in the world. Number five is the dumbbell alarm, which doesn't just get you out of bed, but you actually have to do 30 bicep curls to turn the thing off. It's only 0.6 kilos, but still not a fun way to wake up. The shooting target alarm clock is even worse because the further away you put the thing, the harder it is to actually hit it and stop it. Come on. Oh, for"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "frUGYJvJnZk",
+  "title": "LOUDEST Whistle In The World",
+  "views": 103000000,
+  "x_median": 13.1,
+  "h3": "normal whistle all the way to the loudest whistle in the world this thing",
+  "h8": "normal whistle all the way to the loudest whistle in the world this thing cost 50 cents and you can kind of tell wow that's",
+  "h20": "normal whistle all the way to the loudest whistle in the world this thing cost 50 cents and you can kind of tell wow that's surprisingly loud already the $6 hand whistle though works by squeezing this pouch to force air through the whistle oh shorter and sharper the $60 Tesla cyber"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "gkYfm8G7lSc",
+  "title": "The BRIGHTEST Phone Flash In The World",
+  "views": 79000000,
+  "x_median": 10.1,
+  "h3": "this is an iPhone and this is the largest iPhone in the world",
+  "h8": "this is an iPhone and this is the largest iPhone in the world and just to give you an idea check out how bright this flash is so let's get the thing powered up",
+  "h20": "this is an iPhone and this is the largest iPhone in the world and just to give you an idea check out how bright this flash is so let's get the thing powered up with the largest USBC Cable in the world this is a completely custom cable designed to deliver a lot of power with two very strong magnets that allow it to do this unlock for the most satisfying button"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "ioHSADHA-Go",
+  "title": "$1 vs $2,500 Lightsaber",
+  "views": 76000000,
+  "x_median": 9.7,
+  "h3": "$1 lightsaber all the way to a $2,500 lightsaber",
+  "h8": "$1 lightsaber all the way to a $2,500 lightsaber starting with the $1 actually have to inflate it first does this make you feel like a",
+  "h20": "$1 lightsaber all the way to a $2,500 lightsaber starting with the $1 actually have to inflate it first does this make you feel like a true Jedi Master feel like I'm fine for $10 you get proper thick plastic it's retractable so you can go like this and you can go like this and of course LEDs every single time the saber makes contact"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "KUVWYgTHAr8",
+  "title": "$10 vs $1,000 Air Purifier",
+  "views": 76000000,
+  "x_median": 9.7,
+  "h3": "$10 air purifier all the way to $1,000 air purifier.",
+  "h8": "$10 air purifier all the way to $1,000 air purifier. Okay, $10 purifier. Let's fill this up with smoke and then see how much it can clear in 5 minutes. 3 2 1.",
+  "h20": "$10 air purifier all the way to $1,000 air purifier. Okay, $10 purifier. Let's fill this up with smoke and then see how much it can clear in 5 minutes. 3 2 1. And that is doing absolutely nothing. That was a complete failure. It's cleared about 1% of the smoke. Now, this is a mainstream $50 Russell Hobbs air purifier. So, this one's going to take the air through three separate"
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "XZ8Y5O_pg2E",
+  "title": "The REAL Military Phone Case",
+  "views": 63000000,
+  "x_median": 8.0,
+  "h3": "This is the $150 Juggernaut phone case",
+  "h8": "This is the $150 Juggernaut phone case that's actually used by the real military. Let's see how tough it is. Oh, and",
+  "h20": "This is the $150 Juggernaut phone case that's actually used by the real military. Let's see how tough it is. Oh, and then this is a $10 case for comparison. Oh, no. So, the $10 case phone has got clear cracks all over the screen, but it does still work. And this phone, you can see where it's taking the impact, but nothing on the screen."
+ },
+ {
+  "channel": "Mrwhosetheboss",
+  "id": "5HWWv7Uz_Vs",
+  "title": "Fastest RC Boat EVER!?",
+  "views": 56000000,
+  "x_median": 7.1,
+  "h3": "$10 all the way to a $1,000 remote control boat. So,",
+  "h8": "$10 all the way to a $1,000 remote control boat. So, this is a $10 boat. Where are you going? What the hell are you doing? $30 boat. Oh,",
+  "h20": "$10 all the way to a $1,000 remote control boat. So, this is a $10 boat. Where are you going? What the hell are you doing? $30 boat. Oh, it's got LEDs. This one's actually designed to be able to drive upside down. Let's race. Go. Oh, yeah. Even absolutely smoked it. I over twice as fast. $60 boat. Oh, we finally have a proper controller this time."
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "nvRghr_pdoI",
+  "title": "You can make INVISIBLE folders?!?!",
+  "views": 16000000,
+  "x_median": 119.4,
+  "h3": "did you know you can't name a folder Con in Windows no",
+  "h8": "did you know you can't name a folder Con in Windows no seriously go try it I'll just create a new folder c-o-n window says no you also can't name it aux",
+  "h20": "did you know you can't name a folder Con in Windows no seriously go try it I'll just create a new folder c-o-n window says no you also can't name it aux PRN lpt3 or any of these now I'm not going to get into all the technical reasons of why Windows is like this but let me show you a neat little work around so I'll type Co in like before but at the end I'm going to press alt 255 on my"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "tu1amrfflb8",
+  "title": "NEW Raspberry Pi AI Hat Is a Massive Upgrade",
+  "views": 9400000,
+  "x_median": 70.1,
+  "h3": "Raspberry Pi released this today. The Raspberry Pi",
+  "h8": "Raspberry Pi released this today. The Raspberry Pi AI Hat Plus 2. Bit of a mouthful, but let me show you why this thing is awesome. Because this is",
+  "h20": "Raspberry Pi released this today. The Raspberry Pi AI Hat Plus 2. Bit of a mouthful, but let me show you why this thing is awesome. Because this is the original Raspberry Pi AI Hat Plus. And if you didn't know, this thing kind of sucks. Sorry, Raspberry Pi. First, it has a zero RAM, which means it literally has to steal RAM from the Raspberry Pi to even work. And you can really only use this"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "ElQxbbNBayI",
+  "title": "How Safe are Short Links?",
+  "views": 4900000,
+  "x_median": 36.6,
+  "h3": "you need to stop clicking on shorten links you've seen them before links like",
+  "h8": "you need to stop clicking on shorten links you've seen them before links like this or this or this these bitly links tiny URL they have a big problem you won't know where",
+  "h20": "you need to stop clicking on shorten links you've seen them before links like this or this or this these bitly links tiny URL they have a big problem you won't know where they take you until after you've clicked on them but then it might be too late okay let me show you some tricks to get around this first I'll need a shorten link okay so I found this guy's random Youtube channel let me see if there's any shortened links here here we go get your CCNA so that's bitly"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "_-6grju3KQU",
+  "title": "This OS doesn't care if you get hacked...",
+  "views": 4700000,
+  "x_median": 35.1,
+  "h3": "cubes is the most secure operating system in the world",
+  "h8": "cubes is the most secure operating system in the world this is cubes OS used by the most paranoid people in our society to protect themselves from being SPI",
+  "h20": "cubes is the most secure operating system in the world this is cubes OS used by the most paranoid people in our society to protect themselves from being SPI on this sucker is secure but it's a pain to set up first you pick your persona who you want to be are you work you are you weird you for every version of you you pick cubes will launch a cube an isolated compartment"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "NPmQRQM5Ehk",
+  "title": "Do you know this Gmail hack??",
+  "views": 4100000,
+  "x_median": 30.6,
+  "h3": "I bet you didn't know this Gmail hack and it has to do with Spam emails",
+  "h8": "I bet you didn't know this Gmail hack and it has to do with Spam emails so you you give your email to companies all the time right like pretty much anytime you sign up for something and",
+  "h20": "I bet you didn't know this Gmail hack and it has to do with Spam emails so you you give your email to companies all the time right like pretty much anytime you sign up for something and it's these companies who sell your information to other companies that end up sending you spam but there's a trick you can use to figure out who's doing it to you and I use this all the time so let's say your email is stacylumps124 gmail.com Stacey lumps Alex"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "3WRJOES-gAw",
+  "title": "get past paywalls for FREE!!",
+  "views": 3500000,
+  "x_median": 26.1,
+  "h3": "here's how you get past any paywall for free now you don't have to be some",
+  "h8": "here's how you get past any paywall for free now you don't have to be some expert hacker to figure this out it's actually really easy okay so here I am scrolling through this website dang it paywall",
+  "h20": "here's how you get past any paywall for free now you don't have to be some expert hacker to figure this out it's actually really easy okay so here I am scrolling through this website dang it paywall okay here's what I'm gonna do go to the very front of my address bar and I'm just going to type 12 foot dot IO slash and hit enter and that's it we're past the paywall it's that easy now this trick works for tons of different websites so"
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "0ogfPb6aejo",
+  "title": "2TB of RAM in one AI Supercomputer...",
+  "views": 2300000,
+  "x_median": 17.2,
+  "h3": "This is an AI supercomputer with 2 terb",
+  "h8": "This is an AI supercomputer with 2 terb of RAM. Oh, this can run any AI model you can think of. Go ahead, name",
+  "h20": "This is an AI supercomputer with 2 terb of RAM. Oh, this can run any AI model you can think of. Go ahead, name one. Deepseek 671B. Easy. Knocked it out of the park. Kimi K2 thinking one trillion parameters. Show me something hard. Both at the same time. Yeah, we can do that, too."
+ },
+ {
+  "channel": "NetworkChuck",
+  "id": "Uc18mso08Ro",
+  "title": "I Accidentally Turned Claude Into a Hacker...",
+  "views": 1700000,
+  "x_median": 12.7,
+  "h3": "Um, I accidentally turned Claw Desktop into a hacker. Watch",
+  "h8": "Um, I accidentally turned Claw Desktop into a hacker. Watch this. I downloaded Docker Desktop and I enabled this new thing called the MCP toolkit. MCP",
+  "h20": "Um, I accidentally turned Claw Desktop into a hacker. Watch this. I downloaded Docker Desktop and I enabled this new thing called the MCP toolkit. MCP or the model context protocol gives AI access to tools like Kali Linux. So, I enabled it and then I built a Kali Linux MCP server. It actually wasn't that hard. I had this prompt I made and it tells Claude how to do everything. And"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "PTd98UnJnnU",
+  "title": "This TECH Knife is Insane!",
+  "views": 48000000,
+  "x_median": 9.2,
+  "h3": "That is It's So, this",
+  "h8": "That is It's So, this This is the world's first ultrasonic chef's knife, and I had",
+  "h20": "That is It's So, this This is the world's first ultrasonic chef's knife, and I had to try it. So, I got my hands on it. This is the knife, and it's actually sitting on a magnetic wireless charger because it's battery-powered. So, I get the idea. You hold down this button, and"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "FNnK1J-BdiM",
+  "title": "The World's Largest iPhone Has a Secret...",
+  "views": 43000000,
+  "x_median": 8.3,
+  "h3": "all right so this is an iPhone 14 plus pretty big phone but how big do you think",
+  "h8": "all right so this is an iPhone 14 plus pretty big phone but how big do you think the biggest iPhone in the world is so I wasn't expecting this but YouTuber Matthew",
+  "h20": "all right so this is an iPhone 14 plus pretty big phone but how big do you think the biggest iPhone in the world is so I wasn't expecting this but YouTuber Matthew beam told me he was building the world's biggest iPhone a few days ago and then he showed up with it this thing is fully functional 7 feet tall and weighs close to 500 lb it has a power button here there's also volume buttons and a mute switch"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "acaAW3p5Tqw",
+  "title": "USB-C ALL the things!",
+  "views": 35000000,
+  "x_median": 6.7,
+  "h3": "Okay, I didn't know this was real. So, I opened this flashlight",
+  "h8": "Okay, I didn't know this was real. So, I opened this flashlight and inside I found this rechargeable AA battery,",
+  "h20": "Okay, I didn't know this was real. So, I opened this flashlight and inside I found this rechargeable AA battery, but it's rechargeable via USB type-C. It has a USBC port on it. And so, instead of one of those clunky chargers, I mean, you always have your phone charger drawing you. So, boom. 1,000 mAh USB"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "cShtHM7cFR0",
+  "title": "This Airless Basketball is 3D Printed!",
+  "views": 33000000,
+  "x_median": 6.3,
+  "h3": "so you might have heard about this this is Wilson's new airless",
+  "h8": "so you might have heard about this this is Wilson's new airless basketball prototype it is 3D printed and the number one question everyone wants to know is",
+  "h20": "so you might have heard about this this is Wilson's new airless basketball prototype it is 3D printed and the number one question everyone wants to know is how does it actually bounce but before I even bounce it there are other differences this is a regular NBA ball it feels different like it's got this slick texture to it um it also smells very different"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "KG6Nu72Avqg",
+  "title": "This Product Shouldn't Exist",
+  "views": 29000000,
+  "x_median": 5.6,
+  "h3": "okay so I actually got this recently this is uh it came too late for",
+  "h8": "okay so I actually got this recently this is uh it came too late for the video but I was saying yes to everything and this is one of the things that showed up this is a Magic Mouse",
+  "h20": "okay so I actually got this recently this is uh it came too late for the video but I was saying yes to everything and this is one of the things that showed up this is a Magic Mouse case now just as our refresher this is Apple we're talking about the richest technology company in the world and this is the mouse they ship with their computers it's the best they could do somehow it's terrible it somehow has two fatal flaws one is that it's an ergonomic"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "jrzK4xL_W4Q",
+  "title": "This is not normal",
+  "views": 27000000,
+  "x_median": 5.2,
+  "h3": "So, I took this phone out of my bag the other day, and it's just covered",
+  "h8": "So, I took this phone out of my bag the other day, and it's just covered in scratches, and I was very sad. And then, I",
+  "h20": "So, I took this phone out of my bag the other day, and it's just covered in scratches, and I was very sad. And then, I wiped a bunch of the scratches right off. And that's when I realized that this phone, this OnePlus 15, is not taking damage from the things in my bag. It's it's doing the"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "GQkkHtBD1BM",
+  "title": "Taking 1000 Steps  In Every Smartwatch!",
+  "views": 27000000,
+  "x_median": 5.2,
+  "h3": "I'm curious how accurate the step counters are",
+  "h8": "I'm curious how accurate the step counters are for various smart watches and so in order to test them I'm just going to wear them all at once",
+  "h20": "I'm curious how accurate the step counters are for various smart watches and so in order to test them I'm just going to wear them all at once and just walk a thousand steps and then see how many each of them is counted so I have an Apple Watch Ultra 2 I've got a Samsung Galaxy watch 3 I've got a pixel Watch 2"
+ },
+ {
+  "channel": "mkbhd",
+  "id": "a-El3Ych3hI",
+  "title": "Google Hits Back at iMessage!",
+  "views": 23000000,
+  "x_median": 4.4,
+  "h3": "so Google just flipped the tables on the iPhone a little",
+  "h8": "so Google just flipped the tables on the iPhone a little bit in the ongoing blue bubbles versus green bubbles Saga so up until this",
+  "h20": "so Google just flipped the tables on the iPhone a little bit in the ongoing blue bubbles versus green bubbles Saga so up until this update iPhone's Android's context with green bubbles and SMS but when an iPhone user wants to react to a text which is an iMessage feature the Android User would literally just get a separate text message that said Marquez"
+ },
+ {
+  "channel": "veritasium",
+  "id": "zQ2ZJuUJeyo",
+  "title": "Can you swim in shade balls?",
+  "views": 64000000,
+  "x_median": 13.9,
+  "h3": "I've purchased 10,000 shade balls to try to swim in. Now,",
+  "h8": "I've purchased 10,000 shade balls to try to swim in. Now, there is a scientific and safe way to test this, which would be to go in the shallow end, but I'm going",
+  "h20": "I've purchased 10,000 shade balls to try to swim in. Now, there is a scientific and safe way to test this, which would be to go in the shallow end, but I'm going to jump in the deep end and just see if I can swim. It was probably right about now that I thought back to my conversation with the shade ball manufacturer. You don't recommend swimming in shade balls. So, do you think it's a"
+ },
+ {
+  "channel": "veritasium",
+  "id": "QAWnEVa9vmw",
+  "title": "I waterproofed myself with aerogel!",
+  "views": 63000000,
+  "x_median": 13.7,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "veritasium",
+  "id": "n8WxkqMRgS4",
+  "title": "Falling ladders - why does this happen?",
+  "views": 53000000,
+  "x_median": 11.5,
+  "h3": "These two chain ladders were dropped at exactly the same time,",
+  "h8": "These two chain ladders were dropped at exactly the same time,by Cornell Professor Andy Ruina.The one on the right remains in free-fall,but the one on the left will hit a table.",
+  "h20": "These two chain ladders were dropped at exactly the same time,by Cornell Professor Andy Ruina.The one on the right remains in free-fall,but the one on the left will hit a table.So which one will fall faster:The free falling ladder?The one that hits the table?Or will they both fall at the same rate?"
+ },
+ {
+  "channel": "veritasium",
+  "id": "itSkBESLZeY",
+  "title": "What happens if you cut the green rope?",
+  "views": 52000000,
+  "x_median": 11.3,
+  "h3": "What will happen to this weight if you cut the green rope?",
+  "h8": "What will happen to this weight if you cut the green rope? >> Where is this going to end up? Is it going to go up? Is it going to go going to go down? Or is it going to stay the same?",
+  "h20": "What will happen to this weight if you cut the green rope? >> Where is this going to end up? Is it going to go up? Is it going to go going to go down? Or is it going to stay the same? Can I touch? >> Yeah. Yeah, yeah, you can try it. >> Nothing. >> You don't think anything's going to happen? >> In the same place. >> Uh weight is going to be right over there. >> Wait, like it's going to fly off or what? >> No, not not too much,"
+ },
+ {
+  "channel": "veritasium",
+  "id": "2FLqOI9jw-E",
+  "title": "I call this the 'No, You Don't' Law",
+  "views": 43000000,
+  "x_median": 9.3,
+  "h3": "I like to think of lens's law as the no you don't law",
+  "h8": "I like to think of lens's law as the no you don't law because whatever you try to do nature acts to oppose you there you go if the plate is falling",
+  "h20": "I like to think of lens's law as the no you don't law because whatever you try to do nature acts to oppose you there you go if the plate is falling ity currents are induced to slow its descent but if you try to pick up the plate come on nature"
+ },
+ {
+  "channel": "veritasium",
+  "id": "k5s1cMNTmGs",
+  "title": "How a slinky falls in slow motion #shorts",
+  "views": 36000000,
+  "x_median": 7.8,
+  "h3": "If you drop a slinkydangling under its own weight,",
+  "h8": "If you drop a slinkydangling under its own weight,the bottom won't start fallinguntil the whole slinky has collapsed.This is because",
+  "h20": "If you drop a slinkydangling under its own weight,the bottom won't start fallinguntil the whole slinky has collapsed.This is becauseeach coil is stretchedto support the weightof everything beneath it.So in order for one coil to fall,it needs the coil above it to collapseand so on all the way up to the top.It's like a row of dominoeswhere the tension released at the top"
+ },
+ {
+  "channel": "veritasium",
+  "id": "ORxKf1FN3ro",
+  "title": "The real science of black holes",
+  "views": 33000000,
+  "x_median": 7.2,
+  "h3": "you can never see anything enter a black",
+  "h8": "you can never see anything enter a black hole imagine you trap your Nemesis in a rocket ship and blast him",
+  "h20": "you can never see anything enter a black hole imagine you trap your Nemesis in a rocket ship and blast him off towards a black hole he looks back at you shaking his fist at a constant rate as he Zooms in gravity gets stronger so you would expect him to speed up but that is"
+ },
+ {
+  "channel": "veritasium",
+  "id": "4LYlMqBXTJI",
+  "title": "Why we put spiders on soccer balls",
+  "views": 31000000,
+  "x_median": 6.7,
+  "h3": "The theory is simple. You show the spider a screen",
+  "h8": "The theory is simple. You show the spider a screen with a moving shape that differs from the background in color but not in brightness.",
+  "h20": "The theory is simple. You show the spider a screen with a moving shape that differs from the background in color but not in brightness. And you see if the spider tries to follow. The problem with letting the jumping spider actually turn and respond is that they'll absolutely do so, but it changes some of what they see. So, what we want"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "DOfwOVDKSSk",
+  "title": "Claude got attacked",
+  "views": 155000,
+  "x_median": 7.8,
+  "h3": "Anthropic just sent a letter to the US government saying",
+  "h8": "Anthropic just sent a letter to the US government saying Alibaba, the Chinese company, has executed the largest distillation",
+  "h20": "Anthropic just sent a letter to the US government saying Alibaba, the Chinese company, has executed the largest distillation attack in its history. A distillation attack means that Alibaba asked Claude a bunch of questions, recorded the answers, and then used that to train its own model. In fact,"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "ROKgDeeFAnk",
+  "title": "New BEST AI Memory System",
+  "views": 136000,
+  "x_median": 6.8,
+  "h3": "Milla Jovovich has apparently got into agentic",
+  "h8": "Milla Jovovich has apparently got into agentic engineering. Leeloo Dallas multipass. >> That Milla Jovovich. Here's Milla Jovovich's",
+  "h20": "Milla Jovovich has apparently got into agentic engineering. Leeloo Dallas multipass. >> That Milla Jovovich. Here's Milla Jovovich's GitHub repo. I feel weird saying this stuff, but hey, this is awesome. She has fully open-sourced this and it is the best memory system on the planet for agents."
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "TqxHhuOve2Q",
+  "title": "AI Is Recreating Photoshop and Other Adobe Apps",
+  "views": 130000,
+  "x_median": 6.5,
+  "h3": "Turns out you might never pay for software again. People are stealing",
+  "h8": "Turns out you might never pay for software again. People are stealing software and giving it away for free. And the crazy part is it's completely legal. Here's the",
+  "h20": "Turns out you might never pay for software again. People are stealing software and giving it away for free. And the crazy part is it's completely legal. Here's the entire Adobe suite, Photoshop, Premiere, everything. So, how does this work? Developers have been pointing AI at software and recreating it pixel by pixel without actually seeing the code."
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "oQ_aqiSTLQc",
+  "title": "GPT 5.6 is officially BANNED",
+  "views": 128000,
+  "x_median": 6.4,
+  "h3": "The Trump administration just asked OpenAI to stagger",
+  "h8": "The Trump administration just asked OpenAI to stagger the release of their upcoming GPT 5.6 model. I've been talking about this for",
+  "h20": "The Trump administration just asked OpenAI to stagger the release of their upcoming GPT 5.6 model. I've been talking about this for quite a bit. There was no chance we were going to get a new model from OpenAI while Fable was still banned. And it does seem like we've been waiting a long time since GPT 5.5 was released. We were getting"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "V2lEbLzmq8M",
+  "title": "What GPT-6 Astra Can Do",
+  "views": 122000,
+  "x_median": 6.1,
+  "h3": "Best model I have ever used. Here",
+  "h8": "Best model I have ever used. Here are four things that you should do with it right now. Create incredible games.",
+  "h20": "Best model I have ever used. Here are four things that you should do with it right now. Create incredible games. With a single prompt, you can create a fun, playable game. Here's a Fall Guys clone. Look at this. Look how good it is. Next is browser control. Have it do real work for you. Here it is quickly"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "6ov1JaMVT_U",
+  "title": "What People Are Building With Jev Is Incredible",
+  "views": 113000,
+  "x_median": 5.7,
+  "h3": "Jev might be the most important AI to come out since ChatGPT.",
+  "h8": "Jev might be the most important AI to come out since ChatGPT. It is the fastest AI on the planet, 200 times faster than anything else you've used. This guy rebuilt",
+  "h20": "Jev might be the most important AI to come out since ChatGPT. It is the fastest AI on the planet, 200 times faster than anything else you've used. This guy rebuilt Tesla full self-driving and Jev is making decisions in real time. Here it is literally building a game in real time as it's being played. Here it is auditing over 500 web pages for SEO. Here it is classifying"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "CIlqLzoJiU8",
+  "title": "OpenAI Employee Arrested Over Recording Device",
+  "views": 94000,
+  "x_median": 4.7,
+  "h3": "All right, this is straight out of a movie. An OpenAI employee was just",
+  "h8": "All right, this is straight out of a movie. An OpenAI employee was just arrested by the FBI for planting a sophisticated recording device in the OpenAI",
+  "h20": "All right, this is straight out of a movie. An OpenAI employee was just arrested by the FBI for planting a sophisticated recording device in the OpenAI offices. This is what the device looks like, and this is what the guy looks like. Here's the crazy part. OpenAI found the device and then used their own AI models to figure out what the source"
+ },
+ {
+  "channel": "matthew_berman",
+  "id": "B50IGSrfpbQ",
+  "title": "A Simulated Fruit Fly Is Learning to Drive",
+  "views": 92000,
+  "x_median": 4.6,
+  "h3": "This guy is literally teaching a fly to drive a car.",
+  "h8": "This guy is literally teaching a fly to drive a car. Just about a week ago, Google announced that it had fully mapped the fruit fly's full brain.",
+  "h20": "This guy is literally teaching a fly to drive a car. Just about a week ago, Google announced that it had fully mapped the fruit fly's full brain. So, here's the fly inside the car. It can actually turn the steering wheel already, but it is a terrible driver, crashing into other cars. And it just taught the fruit fly how to parallel park,"
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "VxE9pOFT-88",
+  "title": "New Grok Companions are Wild",
+  "views": 288000,
+  "x_median": 44.7,
+  "h3": "So, this was a release that gathered a lot of attention on the internet. It's",
+  "h8": "So, this was a release that gathered a lot of attention on the internet. It's Grock Companions. What is an AI companion? Well, check out my iPhone right here. You can meet Annie",
+  "h20": "So, this was a release that gathered a lot of attention on the internet. It's Grock Companions. What is an AI companion? Well, check out my iPhone right here. You can meet Annie and Rudy. It's a AI that pretends to be a human and is there to be your friend, your companion, whatever you want to make it. And it's obviously powered by Grock, which does have a reputation of being rather unfiltered"
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "YlxIYvdyxKc",
+  "title": "Gemini 3 is Ridiculously Good at Web Design! 🤯",
+  "views": 108000,
+  "x_median": 16.7,
+  "h3": "Web designers are going crazier with the new Google release. The biggest",
+  "h8": "Web designers are going crazier with the new Google release. The biggest trend that people talk about is it generating crazy good websites. I give it a first try and this is what I got. So,",
+  "h20": "Web designers are going crazier with the new Google release. The biggest trend that people talk about is it generating crazy good websites. I give it a first try and this is what I got. So, let's do something simple here. Just create a stunning front-end for a design studio specializing in architecture that can be previewed in Gemini Canvas, feature that will host the code and that will allow us to see"
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "GK0LIn0u_qA",
+  "title": "GPT-6 Astra is Unbelievable",
+  "views": 105000,
+  "x_median": 16.3,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "1vkIDJh3cYg",
+  "title": "ChatGPT Agent is a HUGE Upgrade!",
+  "views": 84000,
+  "x_median": 13.0,
+  "h3": "We have a banger for you today. We're going to launch chatt agent.",
+  "h8": "We have a banger for you today. We're going to launch chatt agent. >> And what does this agent do? Well, it combines two agentic products that chatt had plus a few more",
+  "h20": "We have a banger for you today. We're going to launch chatt agent. >> And what does this agent do? Well, it combines two agentic products that chatt had plus a few more tools into one thing that they now just call agent. So the agent can research things. It can navigate the internet. It can execute code on its own machine and use those results and it can generate"
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "e24bFPEYooY",
+  "title": "GPT-6 Astra Can Edit Better Than You Can",
+  "views": 40000,
+  "x_median": 6.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "5KrfKLXNQkQ",
+  "title": "ChatGPT Dots Explained in 1 Minute",
+  "views": 36000,
+  "x_median": 5.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "_UabiRJc2Gc",
+  "title": "GPT-6 Astra Creates Magic in Blender",
+  "views": 34000,
+  "x_median": 5.3,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "aiadvantage",
+  "id": "XMIbvqcZvoM",
+  "title": "New Google Platform to Learn Any AI Skill!",
+  "views": 26000,
+  "x_median": 4.0,
+  "h3": "If you want to learn about AI from Google for free, they just",
+  "h8": "If you want to learn about AI from Google for free, they just built that. It's called skills.google and you can try today. And this is brand new, but basically it's a",
+  "h20": "If you want to learn about AI from Google for free, they just built that. It's called skills.google and you can try today. And this is brand new, but basically it's a platform to acquire AI skills. And a lot of this is free. So you can just go into the catalog, look at the different topics here. Some of them are going to be very technical and very concrete. But if you go to these collections, for example, and go to AI boost bites,"
+ },
+ {
+  "channel": "mreflow",
+  "id": "gC18kqOcCEI",
+  "title": "ANOTHER Flying Car? (Not Tesla / Not AI)",
+  "views": 2200000,
+  "x_median": 137.5,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "mreflow",
+  "id": "QzDCfJpVGN8",
+  "title": "Shopping Online Is About To Change Forever",
+  "views": 1000000,
+  "x_median": 62.5,
+  "h3": "There's this new word you're going to hear a lot this year. It's called",
+  "h8": "There's this new word you're going to hear a lot this year. It's called agentic commerce. The basic idea is that instead of endlessly searching through websites",
+  "h20": "There's this new word you're going to hear a lot this year. It's called agentic commerce. The basic idea is that instead of endlessly searching through websites to find what you want to buy, AI agents will do the discovery work for you before you even search, so you're getting matched to the right products with less work. A bunch of tech companies are racing towards this right now, but one of the biggest"
+ },
+ {
+  "channel": "mreflow",
+  "id": "Qy25rSEXpPQ",
+  "title": "Midjourney Built What?!?",
+  "views": 338000,
+  "x_median": 21.1,
+  "h3": "The company famous for turning text to the AI images just built",
+  "h8": "The company famous for turning text to the AI images just built this. A machine that scans your entire body in 60 seconds and can detect details finer",
+  "h20": "The company famous for turning text to the AI images just built this. A machine that scans your entire body in 60 seconds and can detect details finer than a single atom. It's called the Midjourney scanner and it runs on sound. You step into a ring lined with almost 9,000 tiny transducers, each one smaller than a grain of sand. The cool thing is that every single one"
+ },
+ {
+  "channel": "mreflow",
+  "id": "WXWFmwfo1JA",
+  "title": "This Tesla Actually Flies (NOT AI)",
+  "views": 175000,
+  "x_median": 10.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "mreflow",
+  "id": "dyrNQV0F3Zs",
+  "title": "Personal Body Guard Robot - What could go wrong?",
+  "views": 160000,
+  "x_median": 10.0,
+  "h3": "All right, this is the craziest thing I've seen today. This is",
+  "h8": "All right, this is the craziest thing I've seen today. This is the Unitree H2X Kung Fu Legend robot. And the footage you're seeing",
+  "h20": "All right, this is the craziest thing I've seen today. This is the Unitree H2X Kung Fu Legend robot. And the footage you're seeing is all in real time. This isn't sped up. This robot is meant for personal defense. Here we can see it beating the crap out of a car from different angles. Really showing that car who's"
+ },
+ {
+  "channel": "mreflow",
+  "id": "bQN-D8qeAgg",
+  "title": "Viral Post Embarrassingly Exposes AI Haters 💀",
+  "views": 117000,
+  "x_median": 7.3,
+  "h3": "So, this account, put this image up on X and said,",
+  "h8": "So, this account, put this image up on X and said, \"I just generated an image in the style of a Monet painting using AI. Please describe in as much",
+  "h20": "So, this account, put this image up on X and said, \"I just generated an image in the style of a Monet painting using AI. Please describe in as much detail as possible what makes this inferior to a real Monet painting.\" Now, the funny thing is, this is a real Monet painting. >> >> They just said that they generated it, and they added the made with AI tag, which is just a checkbox in X."
+ },
+ {
+  "channel": "mreflow",
+  "id": "1m5Ee9QbLF0",
+  "title": "This Pyramid Could Be Your Next Intern",
+  "views": 96000,
+  "x_median": 6.0,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "mreflow",
+  "id": "qv-KPydJhXs",
+  "title": "Codex Can Now \"Copy\" Your Tasks",
+  "views": 89000,
+  "x_median": 5.6,
+  "h3": "Open AI rolled out record and replay. You can call",
+  "h8": "Open AI rolled out record and replay. You can call upon this record and replay. They will record a video of you doing something on your computer,",
+  "h20": "Open AI rolled out record and replay. You can call upon this record and replay. They will record a video of you doing something on your computer, learn how to do that thing, and then in the future, you can just tell it to do that thing again. So, the example they give here is watch me upload this YouTube video so you can handle these uploads for me in the future. And it watches the video, understands what he"
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "0BZ1C83I2R4",
+  "title": "How Electrical Outlets Work 🤔",
+  "views": 76000000,
+  "x_median": 8.5,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "gyOZv_ckZQU",
+  "title": "Why Dobermans Have Cropped Ears 😞",
+  "views": 50000000,
+  "x_median": 5.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "bZoR8A2znpo",
+  "title": "How They Filmed An Invisible Man In Snow 🤔",
+  "views": 41000000,
+  "x_median": 4.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "OXRzmyOMKVw",
+  "title": "How To Trick The Seeker In Hide And Seek 😏",
+  "views": 41000000,
+  "x_median": 4.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "XFY7-td3LA8",
+  "title": "How Mr. Potato Head Was Invented 🤔",
+  "views": 34000000,
+  "x_median": 3.8,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "mIHafmS6fYc",
+  "title": "Can You Solve The Missing Dollar Riddle? 🤨",
+  "views": 28000000,
+  "x_median": 3.1,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "ob4_mDwWkM0",
+  "title": "What If Humans Had Hummingbird Hearts 🤔",
+  "views": 26000000,
+  "x_median": 2.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "zackdfilms",
+  "id": "xcGZNNWPIA0",
+  "title": "The Last Doomsday Bunker 😟 (fiction)",
+  "views": 24000000,
+  "x_median": 2.7,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "n2sn4kkkGQM",
+  "title": "The Deadly Power of a Coin-Sized Black Hole",
+  "views": 20000000,
+  "x_median": 7.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "hvmIZAvt3jE",
+  "title": "How to Cut a Sandwich Perfectly – With Science",
+  "views": 19000000,
+  "x_median": 7.0,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "Pj20omaP7WI",
+  "title": "Something in Your Kitchen Emits Antimatter",
+  "views": 14000000,
+  "x_median": 5.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "BNAgDOZCydY",
+  "title": "How You Can Live Forever... Maybe.",
+  "views": 14000000,
+  "x_median": 5.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "UKOxj8oP59w",
+  "title": "How Tiny Can a Black Hole Be?",
+  "views": 13000000,
+  "x_median": 4.8,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "LNv4y3wPQA0",
+  "title": "Earth as a Cube – What Would It Look Like?",
+  "views": 13000000,
+  "x_median": 4.8,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "XFM4tCakAXY",
+  "title": "Let's Make Earth Twice as Large!",
+  "views": 12000000,
+  "x_median": 4.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "kurzgesagt",
+  "id": "RzwaiFvyN6s",
+  "title": "How do Lasers Work?",
+  "views": 12000000,
+  "x_median": 4.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "KWbuAjx95-k",
+  "title": "Would you take the road less traveled? #shorts",
+  "views": 561000,
+  "x_median": 4.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "xDNzz8yAH7I",
+  "title": "3 things you may not know about the Declaration of Independence #shorts",
+  "views": 378000,
+  "x_median": 2.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "MdM6osj5Jlg",
+  "title": "Do you ever feel isolated amongst your peers? #shorts",
+  "views": 282000,
+  "x_median": 2.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "_XQTOuSw3d4",
+  "title": "What is Juneteenth, and why is it important? #shorts #juneteenth",
+  "views": 236000,
+  "x_median": 1.8,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "pHWHWHeLUKw",
+  "title": "TED-Ed's top 10 animations of 2022! #shorts",
+  "views": 233000,
+  "x_median": 1.8,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "KP-9g4Q8PRA",
+  "title": "Why isn't Hisako Koyama more famous? #shorts",
+  "views": 199000,
+  "x_median": 1.5,
+  "h3": "foreign",
+  "h8": "foreign 1944 an amateur astronomer pointed a telescope toward the",
+  "h20": "foreign 1944 an amateur astronomer pointed a telescope toward the sky and began drawing the sun's shifting surface little did she know these sketches were the start of one of the most important records of solar activity in human history she"
+ },
+ {
+  "channel": "TEDEd",
+  "id": "gD9TKqQrWkU",
+  "title": "Are we all just players in the game of life? #shorts",
+  "views": 195000,
+  "x_median": 1.5,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TEDEd",
+  "id": "RSbi3BC-N9k",
+  "title": "Changing the future, one student voice at a time #shorts",
+  "views": 179000,
+  "x_median": 1.4,
+  "h3": "I learned about Ted through my son and I researched",
+  "h8": "I learned about Ted through my son and I researched about Ted Ed clubs after that and when I saw the impact",
+  "h20": "I learned about Ted through my son and I researched about Ted Ed clubs after that and when I saw the impact that it could have my mind just was creating all kinds of scenarios that we could go with since then our Eagle 7 Ted Ed Club has helped to spark this initiative with exposing more youth more"
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "V15wrmD5VFs",
+  "title": "What Happens When You Are Shot",
+  "views": 2900000,
+  "x_median": 15.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "1xgDfr8zzfE",
+  "title": "When Russia Will Lose All of Its Top Soldiers  #war",
+  "views": 2900000,
+  "x_median": 15.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "-4ugPoL6MOE",
+  "title": "How Soldiers Storm a Trench",
+  "views": 2500000,
+  "x_median": 13.1,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "syVYb73Yj38",
+  "title": "Why the Russian Military Switched to the AK-12",
+  "views": 1800000,
+  "x_median": 9.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "oWJaVXdNcvM",
+  "title": "How Taiwan Manages with Low Military Spending",
+  "views": 1800000,
+  "x_median": 9.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "SIje8RRnayU",
+  "title": "What is the Freedom of Russia Legion?",
+  "views": 1700000,
+  "x_median": 8.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "BUYMqwsuv_E",
+  "title": "These Countries Will Be Absolutely Destroyed During WW3",
+  "views": 1700000,
+  "x_median": 8.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "TheInfographicsShow",
+  "id": "QZ_4irZZcyQ",
+  "title": "Taiwan's Plan for War Against China #war",
+  "views": 1600000,
+  "x_median": 8.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "3dH91cyjKLw",
+  "title": "I NEED 1 MORE SUBSCRIBER!",
+  "views": 1500000000,
+  "x_median": 28.3,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "llSOvSdU2a8",
+  "title": "I NEED ONE MORE SUBSCRIBER!!",
+  "views": 674000000,
+  "x_median": 12.7,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "KIlYZivq_H4",
+  "title": "This Slinky Can Walk Forever!",
+  "views": 638000000,
+  "x_median": 12.0,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "5JUlNlGqnlw",
+  "title": "World’s Largest Jello Pool",
+  "views": 619000000,
+  "x_median": 11.7,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "jfUU24gaqNg",
+  "title": "3 Levels of Elephant Toothpaste",
+  "views": 367000000,
+  "x_median": 6.9,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "qRJOojiBi-s",
+  "title": "Turning An Egg Into A Bouncy Ball",
+  "views": 332000000,
+  "x_median": 6.3,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "iBh3zOjOCvI",
+  "title": "Jelly Bean Guessing Game HACK",
+  "views": 322000000,
+  "x_median": 6.1,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "MarkRober",
+  "id": "DsZe6TCH3A4",
+  "title": "Turtles or Snakes- Which Do Cars Swerve to Hit More?",
+  "views": 292000000,
+  "x_median": 5.5,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "FvOxLYzHIoM",
+  "title": "i almost won a film festival",
+  "views": 5300000,
+  "x_median": 3.3,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "ct5apl05IF4",
+  "title": "My Twitch Chat got divorced (and re-married)",
+  "views": 5000000,
+  "x_median": 3.1,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "izAUYgOAT2g",
+  "title": "selling my ashes to twitch chat",
+  "views": 4100000,
+  "x_median": 2.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "PIcE3qntlyo",
+  "title": "Twitch Chat learns the Queen's Gambit",
+  "views": 3900000,
+  "x_median": 2.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "156sdsDz66o",
+  "title": "DougDoug buys groceries for Twitch Chat",
+  "views": 3900000,
+  "x_median": 2.4,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "WRdUAb4CPjo",
+  "title": "I built jerma a casino (he lost everything)",
+  "views": 3500000,
+  "x_median": 2.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "zGocixz8TCk",
+  "title": "Twitch Chat, please stop dying",
+  "views": 2600000,
+  "x_median": 1.6,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ },
+ {
+  "channel": "DougDoug",
+  "id": "-6llu4zrCBs",
+  "title": "breaking into my roommates room to do this sponsorship",
+  "views": 2000000,
+  "x_median": 1.2,
+  "h3": "",
+  "h8": "",
+  "h20": ""
+ }
+]

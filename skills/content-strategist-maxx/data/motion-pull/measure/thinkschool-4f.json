@@ -1,0 +1,30 @@
+{
+ "id": "e1cwjeP5Ofs",
+ "label": "thinkschool-4f",
+ "channel": "Think School",
+ "seconds": 995.8,
+ "fps": 25.0,
+ "shots": 233,
+ "cuts_per_min": 14.0,
+ "shot_median_s": 2.24,
+ "shot_p10_s": 0.92,
+ "shot_p90_s": 10.05,
+ "shot_longest_s": 34.8,
+ "first15_shot_median_s": 5.6,
+ "still_share": 0.51,
+ "longest_hold_s": 16.6,
+ "holds_over_1s": 96,
+ "motion_mean": 1.28,
+ "moves_measured": 323,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.2,
+  "middle peak (ease in and out)": 0.29,
+  "late peak (speeds up)": 0.21,
+  "flat (linear)": 0.3
+ },
+ "bpm_est": 80.7,
+ "beat_strength": 0.027,
+ "cut_on_beat_lift": 1.15,
+ "cut_on_beat_share": 0.22,
+ "cut_on_beat_chance": 0.19
+}

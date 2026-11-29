@@ -1,0 +1,64 @@
+== thinkschool-blackrock
+ "cut_on_beat_share": 0.17,
+ "cut_on_beat_chance": 0.17
+}
+== thinkschool-ai-lie
+ "cut_on_beat_share": 0.21,
+ "cut_on_beat_chance": 0.19
+}
+== thinkschool-saudi
+ "cut_on_beat_share": 0.19,
+ "cut_on_beat_chance": 0.18
+}
+== thinkschool-4f
+ "cut_on_beat_share": 0.22,
+ "cut_on_beat_chance": 0.19
+}
+== kaye-claude-motion
+ "cut_on_beat_share": 0.2,
+ "cut_on_beat_chance": 0.21
+}
+== kaye-redbull
+ "cut_on_beat_share": 0.24,
+ "cut_on_beat_chance": 0.26
+}
+== kaye-iphone
+ "cut_on_beat_share": 0.4,
+ "cut_on_beat_chance": 0.4
+}
+== replit-agent3
+ "cut_on_phrase_share": 0.36,
+ "cut_on_phrase_chance": 0.37
+}
+== replit-design
+ "cut_on_beat_share": 0.17,
+ "cut_on_beat_chance": 0.35
+}
+== lovable-2
+ "cut_on_beat_share": 0.24,
+ "cut_on_beat_chance": 0.26
+}
+== lovable-loud
+ "cut_on_beat_share": 0.19,
+ "cut_on_beat_chance": 0.26
+}
+== linear-releases
+ "bpm_est": 112.3,
+ "beat_strength": 0.702
+}
+== stripe-s700
+ "cut_on_beat_share": 0.4,
+ "cut_on_beat_chance": 0.29
+}
+== stripe-reader
+ "cut_on_beat_share": 0.18,
+ "cut_on_beat_chance": 0.24
+}
+== apple-iphone17pro
+ "cut_on_beat_share": 0.37,
+ "cut_on_beat_chance": 0.3
+}
+== apple-a19pro
+ "cut_on_beat_share": 0.42,
+ "cut_on_beat_chance": 0.4
+}

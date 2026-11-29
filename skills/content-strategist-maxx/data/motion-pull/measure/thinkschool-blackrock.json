@@ -1,0 +1,30 @@
+{
+ "id": "tCMzkJxBM5c",
+ "label": "thinkschool-blackrock",
+ "channel": "Think School",
+ "seconds": 1207.9,
+ "fps": 25.0,
+ "shots": 206,
+ "cuts_per_min": 10.2,
+ "shot_median_s": 2.88,
+ "shot_p10_s": 0.8,
+ "shot_p90_s": 14.02,
+ "shot_longest_s": 100.5,
+ "first15_shot_median_s": 4.88,
+ "still_share": 0.51,
+ "longest_hold_s": 23.8,
+ "holds_over_1s": 122,
+ "motion_mean": 1.16,
+ "moves_measured": 508,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.18,
+  "middle peak (ease in and out)": 0.32,
+  "late peak (speeds up)": 0.2,
+  "flat (linear)": 0.3
+ },
+ "bpm_est": 71.8,
+ "beat_strength": 0.026,
+ "cut_on_beat_lift": 0.99,
+ "cut_on_beat_share": 0.17,
+ "cut_on_beat_chance": 0.17
+}

@@ -1,0 +1,1486 @@
+[
+ {
+  "id": "DaAjN-Hs0U5",
+  "duration": 18.88,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 9.43,
+  "motion_energy_p90": 23.09,
+  "still_ratio": 0.22,
+  "mean_luma": 222.5,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.697
+   },
+   {
+    "hex": "#2EB775",
+    "share": 0.11
+   },
+   {
+    "hex": "#E0E1E2",
+    "share": 0.061
+   },
+   {
+    "hex": "#6CCA9E",
+    "share": 0.022
+   },
+   {
+    "hex": "#CFCFCF",
+    "share": 0.017
+   },
+   {
+    "hex": "#9FEAC7",
+    "share": 0.015
+   }
+  ],
+  "description": "Motion Graphics animation of @bolt_kenya 🚕\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 251,
+  "comment_count": 35,
+  "upload_date": "20260625",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 1.57,
+    "len_s": 0.25
+   },
+   {
+    "t": 2.05,
+    "len_s": 0.2
+   },
+   {
+    "t": 9.95,
+    "len_s": 1.6
+   },
+   {
+    "t": 12.0,
+    "len_s": 0.5
+   },
+   {
+    "t": 14.5,
+    "len_s": 0.6
+   },
+   {
+    "t": 16.23,
+    "len_s": 0.95
+   },
+   {
+    "t": 17.48,
+    "len_s": 0.55
+   },
+   {
+    "t": 18.18,
+    "len_s": 0.55
+   }
+  ],
+  "n_beats": 8,
+  "beat_interval_mean_s": 2.37,
+  "hold_len_mean_s": 0.65,
+  "move_s_median": 0.95
+ },
+ {
+  "id": "DbdQhzsMrGN",
+  "duration": 20.29,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 21.49,
+  "motion_energy_p90": 47.68,
+  "still_ratio": 0.16,
+  "mean_luma": 152.5,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.346
+   },
+   {
+    "hex": "#000406",
+    "share": 0.129
+   },
+   {
+    "hex": "#E1E1E2",
+    "share": 0.077
+   },
+   {
+    "hex": "#3B3C3D",
+    "share": 0.04
+   },
+   {
+    "hex": "#041D26",
+    "share": 0.038
+   },
+   {
+    "hex": "#CCCCCC",
+    "share": 0.034
+   }
+  ],
+  "description": "Motion Graphics animation of @dominospizzakenya\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 193,
+  "comment_count": 31,
+  "upload_date": "20260731",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.17,
+    "len_s": 0.35
+   },
+   {
+    "t": 3.1,
+    "len_s": 1.0
+   },
+   {
+    "t": 14.57,
+    "len_s": 0.35
+   },
+   {
+    "t": 17.73,
+    "len_s": 2.35
+   },
+   {
+    "t": 19.65,
+    "len_s": 0.4
+   }
+  ],
+  "n_beats": 5,
+  "beat_interval_mean_s": 4.87,
+  "hold_len_mean_s": 0.89,
+  "move_s_median": 2.02
+ },
+ {
+  "id": "DbnhyWLsrbD",
+  "duration": 11.46,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 9.0,
+  "motion_energy_p90": 13.47,
+  "still_ratio": 0.27,
+  "mean_luma": 187.3,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.644
+   },
+   {
+    "hex": "#010101",
+    "share": 0.22
+   },
+   {
+    "hex": "#E4E4E3",
+    "share": 0.027
+   },
+   {
+    "hex": "#6BE49C",
+    "share": 0.017
+   },
+   {
+    "hex": "#CDCCCB",
+    "share": 0.016
+   },
+   {
+    "hex": "#E1F6EB",
+    "share": 0.014
+   }
+  ],
+  "description": "Motion graphics animation of @ubereats \n\n(Click the link in bio to book a project 🔗)\n\nIb: @nikitasokov_\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 222,
+  "comment_count": 29,
+  "upload_date": "20260804",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 1.77,
+    "len_s": 2.35
+   },
+   {
+    "t": 8.45,
+    "len_s": 1.1
+   },
+   {
+    "t": 11.15,
+    "len_s": 0.5
+   }
+  ],
+  "n_beats": 3,
+  "beat_interval_mean_s": 4.69,
+  "hold_len_mean_s": 1.32,
+  "move_s_median": 3.42
+ },
+ {
+  "id": "DclkKscsRbs",
+  "duration": 11.93,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 8.73,
+  "motion_energy_p90": 12.43,
+  "still_ratio": 0.12,
+  "mean_luma": 149.3,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#E0DFE7",
+    "share": 0.271
+   },
+   {
+    "hex": "#0A0909",
+    "share": 0.232
+   },
+   {
+    "hex": "#CDDCEA",
+    "share": 0.123
+   },
+   {
+    "hex": "#FCFCFC",
+    "share": 0.113
+   },
+   {
+    "hex": "#B5D9EB",
+    "share": 0.054
+   },
+   {
+    "hex": "#232123",
+    "share": 0.032
+   }
+  ],
+  "description": "Still looking for an editor 🤷‍♂️ ?\n#motiondesign #aftereffects #premierpro #videoediting #search",
+  "like_count": 38694,
+  "comment_count": 906,
+  "upload_date": "20260828",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 2.42,
+    "len_s": 0.45
+   },
+   {
+    "t": 8.1,
+    "len_s": 1.6
+   }
+  ],
+  "n_beats": 2,
+  "beat_interval_mean_s": 5.68,
+  "hold_len_mean_s": 1.03,
+  "move_s_median": 4.65
+ },
+ {
+  "id": "DcoPRbosjKR",
+  "duration": 11.93,
+  "fps": 60.0,
+  "res": "1080x1920",
+  "motion_energy_mean": 1.29,
+  "motion_energy_p90": 1.92,
+  "still_ratio": 0.61,
+  "mean_luma": 49.9,
+  "dark_bg": true,
+  "palette": [
+   {
+    "hex": "#020405",
+    "share": 0.44
+   },
+   {
+    "hex": "#212023",
+    "share": 0.14
+   },
+   {
+    "hex": "#02121C",
+    "share": 0.047
+   },
+   {
+    "hex": "#E3E2E9",
+    "share": 0.043
+   },
+   {
+    "hex": "#FBFCFC",
+    "share": 0.04
+   },
+   {
+    "hex": "#00263A",
+    "share": 0.04
+   }
+  ],
+  "description": "Sfx is crispier than a brand new bank note 🤤💵\n#motiondesign #sfx #aftereffects #premierpro #videoediting",
+  "like_count": 491,
+  "comment_count": 31,
+  "upload_date": "20260829",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 1.95,
+    "len_s": 3.9
+   },
+   {
+    "t": 7.65,
+    "len_s": 6.9
+   },
+   {
+    "t": 11.8,
+    "len_s": 0.2
+   }
+  ],
+  "n_beats": 3,
+  "beat_interval_mean_s": 4.93,
+  "hold_len_mean_s": 3.67,
+  "move_s_median": 0.45
+ },
+ {
+  "id": "DcTjPF_Mjzc",
+  "duration": 24.21,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 11.16,
+  "motion_energy_p90": 29.34,
+  "still_ratio": 0.02,
+  "mean_luma": 198.1,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#E4EBF5",
+    "share": 0.395
+   },
+   {
+    "hex": "#CEE1F6",
+    "share": 0.115
+   },
+   {
+    "hex": "#F6F7F9",
+    "share": 0.114
+   },
+   {
+    "hex": "#020303",
+    "share": 0.083
+   },
+   {
+    "hex": "#E3E4E9",
+    "share": 0.06
+   },
+   {
+    "hex": "#ECF0F6",
+    "share": 0.057
+   }
+  ],
+  "description": "Motion Design animation @carrefourkenya \n\n(Click the link in bio to book a project 🔗)\n\n#motiondesign #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 334,
+  "comment_count": 34,
+  "upload_date": "20260821",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 23.82,
+    "len_s": 0.65
+   }
+  ],
+  "n_beats": 1,
+  "beat_interval_mean_s": null,
+  "hold_len_mean_s": 0.65,
+  "move_s_median": null
+ },
+ {
+  "id": "DdHCzAjN8Ej",
+  "duration": 14.29,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 13.09,
+  "motion_energy_p90": 19.37,
+  "still_ratio": 0.13,
+  "mean_luma": 152.9,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#E3E0E8",
+    "share": 0.382
+   },
+   {
+    "hex": "#131112",
+    "share": 0.146
+   },
+   {
+    "hex": "#1F2125",
+    "share": 0.053
+   },
+   {
+    "hex": "#101319",
+    "share": 0.044
+   },
+   {
+    "hex": "#AECFF0",
+    "share": 0.042
+   },
+   {
+    "hex": "#CDDAEC",
+    "share": 0.041
+   }
+  ],
+  "description": "Stop your search for an agentic video editor \n#motiondesign #aftereffects #premierpro #ai #free",
+  "like_count": 604,
+  "comment_count": 58,
+  "upload_date": "20260910",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 3.33,
+    "len_s": 0.25
+   },
+   {
+    "t": 9.57,
+    "len_s": 0.65
+   },
+   {
+    "t": 12.8,
+    "len_s": 0.2
+   },
+   {
+    "t": 13.75,
+    "len_s": 1.0
+   }
+  ],
+  "n_beats": 4,
+  "beat_interval_mean_s": 3.47,
+  "hold_len_mean_s": 0.53,
+  "move_s_median": 2.8
+ },
+ {
+  "id": "DdmATymMUgl",
+  "duration": 17.05,
+  "fps": 30.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 12.02,
+  "motion_energy_p90": 23.66,
+  "still_ratio": 0.08,
+  "mean_luma": 169.6,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FBFCFC",
+    "share": 0.475
+   },
+   {
+    "hex": "#130F11",
+    "share": 0.155
+   },
+   {
+    "hex": "#222022",
+    "share": 0.068
+   },
+   {
+    "hex": "#E6F5FB",
+    "share": 0.029
+   },
+   {
+    "hex": "#82B5E6",
+    "share": 0.02
+   },
+   {
+    "hex": "#6BA1DE",
+    "share": 0.016
+   }
+  ],
+  "description": "Looking for Premium SFX? \n#motiondesign #aftereffects #sfx #sounddesign #ai",
+  "like_count": 967,
+  "comment_count": 50,
+  "upload_date": "20260922",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 3.6,
+    "len_s": 0.4
+   },
+   {
+    "t": 16.35,
+    "len_s": 1.3
+   }
+  ],
+  "n_beats": 2,
+  "beat_interval_mean_s": 12.75,
+  "hold_len_mean_s": 0.85,
+  "move_s_median": 11.9
+ },
+ {
+  "id": "DdRXWglsAVw",
+  "duration": 13.93,
+  "fps": 60.0,
+  "res": "1080x1920",
+  "motion_energy_mean": 2.05,
+  "motion_energy_p90": 2.85,
+  "still_ratio": 0.51,
+  "mean_luma": 43.1,
+  "dark_bg": true,
+  "palette": [
+   {
+    "hex": "#030405",
+    "share": 0.438
+   },
+   {
+    "hex": "#202122",
+    "share": 0.177
+   },
+   {
+    "hex": "#03121C",
+    "share": 0.047
+   },
+   {
+    "hex": "#00253A",
+    "share": 0.038
+   },
+   {
+    "hex": "#E4E1E8",
+    "share": 0.037
+   },
+   {
+    "hex": "#061A26",
+    "share": 0.036
+   }
+  ],
+  "description": "POV: How much would you charge for this edit? 💵😍\n#motiondesign #aftereffects #premierpro #behindthescenes #rates",
+  "like_count": 318,
+  "comment_count": 32,
+  "upload_date": "20260914",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.95,
+    "len_s": 1.9
+   },
+   {
+    "t": 3.83,
+    "len_s": 2.75
+   },
+   {
+    "t": 5.67,
+    "len_s": 0.45
+   },
+   {
+    "t": 6.7,
+    "len_s": 1.1
+   },
+   {
+    "t": 8.22,
+    "len_s": 1.35
+   },
+   {
+    "t": 9.82,
+    "len_s": 1.55
+   },
+   {
+    "t": 11.55,
+    "len_s": 1.3
+   },
+   {
+    "t": 13.22,
+    "len_s": 1.35
+   }
+  ],
+  "n_beats": 8,
+  "beat_interval_mean_s": 1.75,
+  "hold_len_mean_s": 1.47,
+  "move_s_median": 0.3
+ },
+ {
+  "id": "DdwRQMisxq9",
+  "duration": 12.78,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 13.22,
+  "motion_energy_p90": 30.35,
+  "still_ratio": 0.13,
+  "mean_luma": 174.6,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.546
+   },
+   {
+    "hex": "#212023",
+    "share": 0.111
+   },
+   {
+    "hex": "#110E0F",
+    "share": 0.063
+   },
+   {
+    "hex": "#504E4F",
+    "share": 0.047
+   },
+   {
+    "hex": "#14141C",
+    "share": 0.029
+   },
+   {
+    "hex": "#131926",
+    "share": 0.022
+   }
+  ],
+  "description": "Stop looking for Premium Effects\n#motiondesign #aftereffects #premierpro #ai #effects",
+  "like_count": 763,
+  "comment_count": 42,
+  "upload_date": "20260926",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.53,
+    "len_s": 1.05
+   },
+   {
+    "t": 12.32,
+    "len_s": 0.75
+   }
+  ],
+  "n_beats": 2,
+  "beat_interval_mean_s": 11.79,
+  "hold_len_mean_s": 0.9,
+  "move_s_median": 10.9
+ },
+ {
+  "id": "DeCVJDPMcxJ",
+  "duration": 16.17,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 18.68,
+  "motion_energy_p90": 35.33,
+  "still_ratio": 0.12,
+  "mean_luma": 166.8,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.577
+   },
+   {
+    "hex": "#121011",
+    "share": 0.185
+   },
+   {
+    "hex": "#13141B",
+    "share": 0.032
+   },
+   {
+    "hex": "#232326",
+    "share": 0.024
+   },
+   {
+    "hex": "#131A26",
+    "share": 0.023
+   },
+   {
+    "hex": "#3A3A3B",
+    "share": 0.014
+   }
+  ],
+  "description": "Stop posting Unfinished Clips\n#motiondesign #aftereffects #premierpro #ai #ronaldo",
+  "like_count": 401,
+  "comment_count": 37,
+  "upload_date": "20261003",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.12,
+    "len_s": 0.25
+   },
+   {
+    "t": 12.07,
+    "len_s": 0.75
+   },
+   {
+    "t": 15.47,
+    "len_s": 1.25
+   }
+  ],
+  "n_beats": 3,
+  "beat_interval_mean_s": 7.68,
+  "hold_len_mean_s": 0.75,
+  "move_s_median": 4.7
+ },
+ {
+  "id": "DeMmnl5sLVC",
+  "duration": 18.18,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 14.47,
+  "motion_energy_p90": 33.18,
+  "still_ratio": 0.08,
+  "mean_luma": 202.3,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FBFBFB",
+    "share": 0.587
+   },
+   {
+    "hex": "#1F1F1F",
+    "share": 0.113
+   },
+   {
+    "hex": "#F6E7E2",
+    "share": 0.055
+   },
+   {
+    "hex": "#F2D6CC",
+    "share": 0.025
+   },
+   {
+    "hex": "#0C0B0B",
+    "share": 0.023
+   },
+   {
+    "hex": "#FC003C",
+    "share": 0.023
+   }
+  ],
+  "description": "Stop using different applications 😡\n#motiondesign #aftereffects #premierpro #ai #claude",
+  "like_count": 607,
+  "comment_count": 52,
+  "upload_date": "20261007",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.95,
+    "len_s": 0.3
+   },
+   {
+    "t": 11.8,
+    "len_s": 0.4
+   },
+   {
+    "t": 17.45,
+    "len_s": 1.3
+   }
+  ],
+  "n_beats": 3,
+  "beat_interval_mean_s": 8.25,
+  "hold_len_mean_s": 0.67,
+  "move_s_median": 7.65
+ },
+ {
+  "id": "Df4rOmYsqSU",
+  "duration": 12.78,
+  "fps": 60.0,
+  "res": "1080x1920",
+  "motion_energy_mean": 4.31,
+  "motion_energy_p90": 8.89,
+  "still_ratio": 0.13,
+  "mean_luma": 73.0,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#070607",
+    "share": 0.338
+   },
+   {
+    "hex": "#212121",
+    "share": 0.185
+   },
+   {
+    "hex": "#E3E3E4",
+    "share": 0.055
+   },
+   {
+    "hex": "#F9FAF9",
+    "share": 0.053
+   },
+   {
+    "hex": "#CACACA",
+    "share": 0.044
+   },
+   {
+    "hex": "#B3B4B4",
+    "share": 0.041
+   }
+  ],
+  "description": "POV: You finished your client edit on time for GTA 6 🎮 🌇🌴 #aftereffects #motiondesign #gta6 #gta #premierpro",
+  "like_count": 166,
+  "comment_count": 21,
+  "upload_date": "20261118",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.93,
+    "len_s": 1.85
+   },
+   {
+    "t": 12.2,
+    "len_s": 1.1
+   }
+  ],
+  "n_beats": 2,
+  "beat_interval_mean_s": 11.27,
+  "hold_len_mean_s": 1.48,
+  "move_s_median": 9.8
+ },
+ {
+  "id": "DT5dmAcDVkR",
+  "duration": 19.55,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 7.99,
+  "motion_energy_p90": 15.92,
+  "still_ratio": 0.18,
+  "mean_luma": 218.3,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FBFBFB",
+    "share": 0.579
+   },
+   {
+    "hex": "#E2E2E2",
+    "share": 0.113
+   },
+   {
+    "hex": "#F8C8CD",
+    "share": 0.059
+   },
+   {
+    "hex": "#CDCDCD",
+    "share": 0.053
+   },
+   {
+    "hex": "#050202",
+    "share": 0.05
+   },
+   {
+    "hex": "#FAE2E5",
+    "share": 0.045
+   }
+  ],
+  "description": "Motion Graphics animation of Kilimall 🛒\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 66,
+  "comment_count": 11,
+  "upload_date": "20260124",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 3.02,
+    "len_s": 0.85
+   },
+   {
+    "t": 6.55,
+    "len_s": 0.9
+   },
+   {
+    "t": 12.35,
+    "len_s": 1.6
+   },
+   {
+    "t": 16.7,
+    "len_s": 0.5
+   },
+   {
+    "t": 17.7,
+    "len_s": 0.3
+   },
+   {
+    "t": 18.93,
+    "len_s": 1.05
+   }
+  ],
+  "n_beats": 6,
+  "beat_interval_mean_s": 3.18,
+  "hold_len_mean_s": 0.87,
+  "move_s_median": 0.7
+ },
+ {
+  "id": "DU-7s8HjLhA",
+  "duration": 19.95,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 15.15,
+  "motion_energy_p90": 29.35,
+  "still_ratio": 0.14,
+  "mean_luma": 178.6,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.599
+   },
+   {
+    "hex": "#0C0C0C",
+    "share": 0.206
+   },
+   {
+    "hex": "#DFDFE0",
+    "share": 0.058
+   },
+   {
+    "hex": "#2D3234",
+    "share": 0.05
+   },
+   {
+    "hex": "#1C1E22",
+    "share": 0.022
+   },
+   {
+    "hex": "#535355",
+    "share": 0.005
+   }
+  ],
+  "description": "Motion graphics animation of @carrefourkenya 🛒\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 127,
+  "comment_count": 21,
+  "upload_date": "20260220",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.12,
+    "len_s": 0.25
+   },
+   {
+    "t": 13.85,
+    "len_s": 0.5
+   },
+   {
+    "t": 16.75,
+    "len_s": 0.2
+   },
+   {
+    "t": 18.05,
+    "len_s": 0.3
+   },
+   {
+    "t": 18.82,
+    "len_s": 0.85
+   },
+   {
+    "t": 19.62,
+    "len_s": 0.45
+   }
+  ],
+  "n_beats": 6,
+  "beat_interval_mean_s": 3.9,
+  "hold_len_mean_s": 0.43,
+  "move_s_median": 1.05
+ },
+ {
+  "id": "DUYnWRIjCRY",
+  "duration": 11.47,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 6.27,
+  "motion_energy_p90": 16.76,
+  "still_ratio": 0.19,
+  "mean_luma": 220.2,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#E1DFE6",
+    "share": 0.812
+   },
+   {
+    "hex": "#FCFBFC",
+    "share": 0.066
+   },
+   {
+    "hex": "#CAC7CE",
+    "share": 0.043
+   },
+   {
+    "hex": "#030101",
+    "share": 0.011
+   },
+   {
+    "hex": "#D5D1D9",
+    "share": 0.009
+   },
+   {
+    "hex": "#D9D5DD",
+    "share": 0.008
+   }
+  ],
+  "description": "Motion Graphics animation of @burgerking.ke\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 138,
+  "comment_count": 12,
+  "upload_date": "20260205",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 2.42,
+    "len_s": 0.65
+   },
+   {
+    "t": 7.75,
+    "len_s": 0.3
+   },
+   {
+    "t": 9.55,
+    "len_s": 1.8
+   },
+   {
+    "t": 11.12,
+    "len_s": 0.55
+   }
+  ],
+  "n_beats": 4,
+  "beat_interval_mean_s": 2.9,
+  "hold_len_mean_s": 0.82,
+  "move_s_median": 0.75
+ },
+ {
+  "id": "DVQyqq-DeYM",
+  "duration": 12.86,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 9.54,
+  "motion_energy_p90": 23.98,
+  "still_ratio": 0.24,
+  "mean_luma": 197.6,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.613
+   },
+   {
+    "hex": "#D80B25",
+    "share": 0.114
+   },
+   {
+    "hex": "#000000",
+    "share": 0.079
+   },
+   {
+    "hex": "#E8E9E9",
+    "share": 0.066
+   },
+   {
+    "hex": "#3A3B3B",
+    "share": 0.019
+   },
+   {
+    "hex": "#6D6D6D",
+    "share": 0.011
+   }
+  ],
+  "description": "Motion graphics animation of @officialkenyaairways ✈️\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 1596,
+  "comment_count": 107,
+  "upload_date": "20260227",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 2.65,
+    "len_s": 0.4
+   },
+   {
+    "t": 10.32,
+    "len_s": 0.25
+   },
+   {
+    "t": 11.38,
+    "len_s": 1.45
+   },
+   {
+    "t": 12.53,
+    "len_s": 0.55
+   }
+  ],
+  "n_beats": 4,
+  "beat_interval_mean_s": 3.29,
+  "hold_len_mean_s": 0.66,
+  "move_s_median": 0.45
+ },
+ {
+  "id": "DVyXl3bjH8s",
+  "duration": 15.56,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 10.48,
+  "motion_energy_p90": 22.44,
+  "still_ratio": 0.2,
+  "mean_luma": 206.0,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.639
+   },
+   {
+    "hex": "#070606",
+    "share": 0.123
+   },
+   {
+    "hex": "#E4E2E3",
+    "share": 0.067
+   },
+   {
+    "hex": "#B0A09C",
+    "share": 0.014
+   },
+   {
+    "hex": "#DFCFCB",
+    "share": 0.013
+   },
+   {
+    "hex": "#C9B7B3",
+    "share": 0.012
+   }
+  ],
+  "description": "Motion Graphics animation of @bigsquareke 🥘\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 198,
+  "comment_count": 19,
+  "upload_date": "20260312",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 2.45,
+    "len_s": 0.2
+   },
+   {
+    "t": 8.65,
+    "len_s": 0.5
+   },
+   {
+    "t": 11.18,
+    "len_s": 0.35
+   },
+   {
+    "t": 12.18,
+    "len_s": 0.35
+   },
+   {
+    "t": 13.7,
+    "len_s": 2.2
+   },
+   {
+    "t": 15.2,
+    "len_s": 0.5
+   }
+  ],
+  "n_beats": 6,
+  "beat_interval_mean_s": 2.55,
+  "hold_len_mean_s": 0.68,
+  "move_s_median": 0.65
+ },
+ {
+  "id": "DY7FSJjsbFN",
+  "duration": 17.65,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 11.48,
+  "motion_energy_p90": 19.58,
+  "still_ratio": 0.15,
+  "mean_luma": 238.4,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFBFB",
+    "share": 0.797
+   },
+   {
+    "hex": "#CACACA",
+    "share": 0.047
+   },
+   {
+    "hex": "#E1DFE1",
+    "share": 0.023
+   },
+   {
+    "hex": "#F7E4E8",
+    "share": 0.019
+   },
+   {
+    "hex": "#E1CCE2",
+    "share": 0.007
+   },
+   {
+    "hex": "#F9EDF2",
+    "share": 0.007
+   }
+  ],
+  "description": "Motion Graphics animation of @pizzahutkenya 🍕\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 246,
+  "comment_count": 34,
+  "upload_date": "20260529",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 4.8,
+    "len_s": 1.4
+   },
+   {
+    "t": 8.2,
+    "len_s": 0.3
+   },
+   {
+    "t": 14.28,
+    "len_s": 0.65
+   },
+   {
+    "t": 15.32,
+    "len_s": 0.25
+   },
+   {
+    "t": 16.02,
+    "len_s": 0.65
+   },
+   {
+    "t": 17.07,
+    "len_s": 0.35
+   }
+  ],
+  "n_beats": 6,
+  "beat_interval_mean_s": 2.45,
+  "hold_len_mean_s": 0.6,
+  "move_s_median": 0.6
+ },
+ {
+  "id": "DYZpz1QM6iU",
+  "duration": 19.76,
+  "fps": 60.0,
+  "res": "1080x1080",
+  "motion_energy_mean": 16.3,
+  "motion_energy_p90": 38.17,
+  "still_ratio": 0.08,
+  "mean_luma": 122.4,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFC",
+    "share": 0.379
+   },
+   {
+    "hex": "#0C0709",
+    "share": 0.29
+   },
+   {
+    "hex": "#271C20",
+    "share": 0.05
+   },
+   {
+    "hex": "#201419",
+    "share": 0.04
+   },
+   {
+    "hex": "#1A1013",
+    "share": 0.034
+   },
+   {
+    "hex": "#534E4F",
+    "share": 0.03
+   }
+  ],
+  "description": "National Treasures 💰🥶\n\n(Click the link in bio to book a project 🔗)\n\n#drake #iceman #motiongraphics #animation #aftereffects",
+  "like_count": 284,
+  "comment_count": 24,
+  "upload_date": "20260516",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 0.38,
+    "len_s": 0.75
+   },
+   {
+    "t": 3.35,
+    "len_s": 0.3
+   },
+   {
+    "t": 19.23,
+    "len_s": 0.95
+   }
+  ],
+  "n_beats": 3,
+  "beat_interval_mean_s": 9.43,
+  "hold_len_mean_s": 0.67,
+  "move_s_median": 8.85
+ },
+ {
+  "id": "DYzWZkjMfss",
+  "duration": 14.84,
+  "fps": 60.0,
+  "res": "1920x1080",
+  "motion_energy_mean": 12.79,
+  "motion_energy_p90": 28.55,
+  "still_ratio": 0.19,
+  "mean_luma": 228.4,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#FCFCFB",
+    "share": 0.737
+   },
+   {
+    "hex": "#707070",
+    "share": 0.036
+   },
+   {
+    "hex": "#E3E9E6",
+    "share": 0.027
+   },
+   {
+    "hex": "#FBF7E5",
+    "share": 0.026
+   },
+   {
+    "hex": "#393939",
+    "share": 0.022
+   },
+   {
+    "hex": "#FAF4CF",
+    "share": 0.022
+   }
+  ],
+  "description": "Motion Graphics animation of @glovo_ke 🚐\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 1365,
+  "comment_count": 79,
+  "upload_date": "20260526",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 1.82,
+    "len_s": 1.35
+   },
+   {
+    "t": 10.28,
+    "len_s": 1.05
+   },
+   {
+    "t": 13.28,
+    "len_s": 1.25
+   },
+   {
+    "t": 14.62,
+    "len_s": 0.25
+   }
+  ],
+  "n_beats": 4,
+  "beat_interval_mean_s": 4.27,
+  "hold_len_mean_s": 0.98,
+  "move_s_median": 1.85
+ },
+ {
+  "id": "DZAolRksHVp",
+  "duration": 14.83,
+  "fps": 30.0,
+  "res": "720x1280",
+  "motion_energy_mean": 4.38,
+  "motion_energy_p90": 8.27,
+  "still_ratio": 0.22,
+  "mean_luma": 82.6,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#040402",
+    "share": 0.328
+   },
+   {
+    "hex": "#232220",
+    "share": 0.074
+   },
+   {
+    "hex": "#B3B3B3",
+    "share": 0.066
+   },
+   {
+    "hex": "#9B9B9B",
+    "share": 0.058
+   },
+   {
+    "hex": "#C9C9C9",
+    "share": 0.056
+   },
+   {
+    "hex": "#232002",
+    "share": 0.054
+   }
+  ],
+  "description": "POV: you slept at 6am while trying to make this edit 😴\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 528,
+  "comment_count": 39,
+  "upload_date": "20260531",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 1.27,
+    "len_s": 2.55
+   },
+   {
+    "t": 8.32,
+    "len_s": 0.25
+   },
+   {
+    "t": 10.43,
+    "len_s": 1.45
+   },
+   {
+    "t": 13.32,
+    "len_s": 1.25
+   },
+   {
+    "t": 14.65,
+    "len_s": 0.3
+   }
+  ],
+  "n_beats": 5,
+  "beat_interval_mean_s": 3.35,
+  "hold_len_mean_s": 1.16,
+  "move_s_median": 1.4
+ },
+ {
+  "id": "DZNFclBMa5K",
+  "duration": 17.63,
+  "fps": 60.0,
+  "res": "1080x1920",
+  "motion_energy_mean": 3.21,
+  "motion_energy_p90": 4.99,
+  "still_ratio": 0.25,
+  "mean_luma": 75.7,
+  "dark_bg": false,
+  "palette": [
+   {
+    "hex": "#060404",
+    "share": 0.381
+   },
+   {
+    "hex": "#B3B3B3",
+    "share": 0.077
+   },
+   {
+    "hex": "#211F1F",
+    "share": 0.07
+   },
+   {
+    "hex": "#CACACA",
+    "share": 0.064
+   },
+   {
+    "hex": "#230101",
+    "share": 0.061
+   },
+   {
+    "hex": "#9C9C9C",
+    "share": 0.054
+   }
+  ],
+  "description": "POV:  the average video editor at 3am 😭😴\n\n(Click the link in bio to book a project 🔗)\n\n#motiongraphics #animation #aftereffects #kenya #nairobikenya",
+  "like_count": 514,
+  "comment_count": 36,
+  "upload_date": "20260605",
+  "view_count": null,
+  "holds": [
+   {
+    "t": 4.88,
+    "len_s": 1.95
+   },
+   {
+    "t": 8.18,
+    "len_s": 0.75
+   },
+   {
+    "t": 9.5,
+    "len_s": 0.7
+   },
+   {
+    "t": 12.35,
+    "len_s": 0.6
+   },
+   {
+    "t": 15.53,
+    "len_s": 3.55
+   }
+  ],
+  "n_beats": 5,
+  "beat_interval_mean_s": 2.66,
+  "hold_len_mean_s": 1.51,
+  "move_s_median": 1.05
+ }
+]

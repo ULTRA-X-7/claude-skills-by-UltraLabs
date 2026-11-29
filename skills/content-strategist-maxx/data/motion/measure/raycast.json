@@ -1,0 +1,30 @@
+{
+ "id": "ykaj0pS4A1A",
+ "label": "raycast",
+ "channel": "Raycast",
+ "seconds": 50.8,
+ "fps": 23.98,
+ "shots": 27,
+ "cuts_per_min": 30.7,
+ "shot_median_s": 1.58,
+ "shot_p10_s": 0.92,
+ "shot_p90_s": 3.88,
+ "shot_longest_s": 5.1,
+ "first15_shot_median_s": 1.86,
+ "still_share": 0.78,
+ "longest_hold_s": 9.5,
+ "holds_over_1s": 9,
+ "motion_mean": 1.42,
+ "moves_measured": 13,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.15,
+  "middle peak (ease in and out)": 0.23,
+  "late peak (speeds up)": 0.46,
+  "flat (linear)": 0.15
+ },
+ "bpm_est": 152.0,
+ "beat_strength": 0.229,
+ "cut_on_beat_lift": 0.87,
+ "cut_on_beat_share": 0.31,
+ "cut_on_beat_chance": 0.36
+}

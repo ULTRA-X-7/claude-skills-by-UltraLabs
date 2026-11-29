@@ -1,0 +1,184 @@
+## zackdfilms (median 8,900,000 views)
+- 8.5x | 76,000,000 | How Electrical Outlets Work 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.6x | 50,000,000 | Why Dobermans Have Cropped Ears 😞
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.6x | 41,000,000 | How To Trick The Seeker In Hide And Seek 😏
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.9x | 35,000,000 | How Mr. Potato Head Was Invented 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.1x | 28,000,000 | Can You Solve The Missing Dollar Riddle? 🤨
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.0x | 27,000,000 | What If Humans Had Hummingbird Hearts 🤔
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.7x | 24,000,000 | The Last Doomsday Bunker 😟 (fiction)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## kurzgesagt (median 2,700,000 views)
+- 7.4x | 20,000,000 | The Deadly Power of a Coin-Sized Black Hole
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 7.0x | 19,000,000 | How to Cut a Sandwich Perfectly - With Science
+  - 0-3s: cutting sandwiches with much science with a single straight
+  - 0-8s: cutting sandwiches with much science with a single straight cut can you half a three ingredient sandwich with all components perfectly halved there's
+- 5.2x | 14,000,000 | Something in Your Kitchen Emits Antimatter
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.2x | 14,000,000 | How You Can Live Forever... Maybe.
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.8x | 13,000,000 | How Tiny Can a Black Hole Be?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.8x | 13,000,000 | Earth as a Cube - What Would It Look Like?
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.4x | 12,000,000 | Let's Make Earth Twice as Large!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## MarkRober (median 53,000,000 views)
+- 28.3x | 1,500,000,000 | I NEED 1 MORE SUBSCRIBER!
+  - 0-3s: I'm about to hit 30 million subscribers. THERE'S ALMOST
+  - 0-8s: I'm about to hit 30 million subscribers. THERE'S ALMOST 50 LEFT. THERE IT IS. OH
+- 12.9x | 682,000,000 | I NEED ONE MORE SUBSCRIBER!!
+  - 0-3s: I'm about to hit 40 million subscribers. There's almost
+  - 0-8s: I'm about to hit 40 million subscribers. There's almost 100 LEFT. THERE WE GO.
+- 12.0x | 638,000,000 | This Slinky Can Walk Forever!
+  - 0-3s: This is a Slinky, and this is the world's first
+  - 0-8s: This is a Slinky, and this is the world's first infinite Slinky staircase. And I made it because as a kid, I would always try and see how many stairs I
+- 11.7x | 619,000,000 | World's Largest Jello Pool
+  - 0-3s: This is a pound of Jell-O, but this is
+  - 0-8s: This is a pound of Jell-O, but this is 30,000 lbs of Jell-O. And I made it cuz ever since I was a kid, I've always wondered what it would look like
+- 6.9x | 367,000,000 | 3 Levels of Elephant Toothpaste
+  - 0-3s: It's not doing it, Mark.
+  - 0-8s: It's not doing it, Mark. Holy That's the first of three.
+- 6.3x | 332,000,000 | Turning An Egg Into A Bouncy Ball
+  - 0-3s: This is an egg. And this is also an egg
+  - 0-8s: This is an egg. And this is also an egg that was first soaked in vinegar. That is so cool. I bet I can cook this egg faster than you can explain
+- 6.1x | 322,000,000 | Jelly Bean Guessing Game HACK
+  - 0-3s: Here's how to win a jelly bean guessing contest every time.
+  - 0-8s: Here's how to win a jelly bean guessing contest every time. Hey, guess how many jelly beans? 3,000. 790. 379. 600.
+
+## Mythpat (median 8,300,000 views)
+- 9.9x | 82,000,000 | when ACP plays AMONG US
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 9.0x | 75,000,000 | Mission Completed ✅️ @MrBeast
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 6.0x | 50,000,000 | how to dub for @MrBeast
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.6x | 38,000,000 | First Indian To Buy GTA 6 🤣🤣😎😎 #gta6 #gaming
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.7x | 22,000,000 | MY HOUSE IS HAUNTED (pls help)
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.3x | 19,000,000 | My Top 3 Best Android Games 😎🎮 #TeamAndroid
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.2x | 18,000,000 | i made PS5 at home
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## KreekCraft (median 778,500 views)
+- 3.0x | 2,300,000 | How To Unlock the Classic Roblox Theme
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 3.0x | 2,300,000 | warning to roblox players
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.4x | 1,900,000 | HE BROKE ROBLOX 😱
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.4x | 1,900,000 | please stop this 😭
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.3x | 1,800,000 | BAD NEWS.. 😭
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.3x | 1,800,000 | please stop bullying me
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.1x | 1,600,000 | kids can't play roblox anymore 😭
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## https://www.youtube.com/channel/UCXUJJNoP1QupwsYIWFXmsZg (median 489,000 views)
+- 2.7x | 1,300,000 | My First Tech Product was a Failure 😕
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.6x | 798,000 | 4,00,000+ Happy Customers on Overlays 🔥
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.4x | 702,000 | My First Tech Product Update
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.0x | 489,000 | Smartwatch Launch Date Revealed🚀
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 0.8x | 389,000 | Best Phone Under ₹15,000 ?!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 0.7x | 358,000 | This Phone Can Survive in Hot Water 🥵
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 0.4x | 192,000 | Motorola g57 Power is here 🔥
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## https://www.youtube.com/channel/UC-CSyyi47VX1lD9zyeABW3w (median 11,000,000 views)
+- 2.1x | 23,000,000 | Don't Buy the New iPhone Duo! ⚠️
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 2.0x | 22,000,000 | 🚨Cancerous Chemical in Indian Food! #dhruvrathee
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.8x | 20,000,000 | Air India Ahmedabad Plane Crash: What We Know Till Now
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.6x | 18,000,000 | Burj Khalifa has been Destroyed.... by Indian Media #IranWar
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.6x | 18,000,000 | Indian Media will NEVER show you this!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.5x | 17,000,000 | Raghav Chadha Joins BJP!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 1.5x | 16,000,000 | Meet Bengal's New CM
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+
+## https://www.youtube.com/channel/UClXAalunTPaX1YV185DWUeg (median 63,500 views)
+- 20.5x | 1,300,000 | This Indian Startup Did What the US & China Navy COULDN'T! 🤯
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 10.0x | 634,000 | Stop Paying For Claude Code! Run It FREE Now 🛑
+  - 0-3s: Run cloud code completely free with this trick.
+  - 0-8s: Run cloud code completely free with this trick. Use it before this video gets deleted. >> >> Here's how you do it. Just install this one extension
+- 5.9x | 376,000 | Why AI Companies Are Shredding Millions of Physical Books! 🤯
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 5.8x | 367,000 | The Secret Way This Indian Man Found 25 Hidden Land Plots! 🤫
+  - 0-3s: This Indian man found 25 hidden land plots using
+  - 0-8s: This Indian man found 25 hidden land plots using AI in his village in Uttar Pradesh and shared his full process on LinkedIn. Here's what happened.
+- 5.2x | 333,000 | This 1 Free Tool Replaced My Entire Video Production Team!
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.3x | 274,000 | Mukesh Ambani Is Selling a Computer That DOESN'T EXIST! 🤯
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+- 4.2x | 267,000 | GPT-6 Astra is NOT AGI... Here's the Real Truth! 🛑
+  - 0-3s: (no speech or no captions)
+  - 0-8s: (none)
+

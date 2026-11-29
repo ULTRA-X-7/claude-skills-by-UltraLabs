@@ -1,0 +1,30 @@
+{
+ "id": "zZ1bgIaoPas",
+ "label": "kaye-redbull",
+ "channel": "kaye.creatives",
+ "seconds": 1080.2,
+ "fps": 23.98,
+ "shots": 227,
+ "cuts_per_min": 12.6,
+ "shot_median_s": 3.38,
+ "shot_p10_s": 0.96,
+ "shot_p90_s": 9.83,
+ "shot_longest_s": 35.9,
+ "first15_shot_median_s": 1.29,
+ "still_share": 0.71,
+ "longest_hold_s": 19.2,
+ "holds_over_1s": 182,
+ "motion_mean": 1.42,
+ "moves_measured": 233,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.32,
+  "middle peak (ease in and out)": 0.33,
+  "late peak (speeds up)": 0.21,
+  "flat (linear)": 0.14
+ },
+ "bpm_est": 112.3,
+ "beat_strength": 0.015,
+ "cut_on_beat_lift": 0.92,
+ "cut_on_beat_share": 0.24,
+ "cut_on_beat_chance": 0.26
+}

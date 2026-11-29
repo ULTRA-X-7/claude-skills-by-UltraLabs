@@ -1,0 +1,78 @@
+{
+ "_note": "Tagged by eye from numbered sheets on 2026-11-17. n is the winner's rank in tools/openings.py order (small channels first, then by score). kind uses Aprilynne Alter's five kinds. face: none, real, game, drawn.",
+ "ai-versus": {
+  "1": ["result", "split in two, each AI's game scene, logo over each half", "ChatGPT / Gemini", "none"],
+  "2": ["story", "four tall panels, one per AI, logo in each, map behind", "GROK / CHATGPT / CLAUDE / GEMINI", "none"],
+  "3": ["result", "four colored panels, one icon per model", "Haiku / Sonnet / Opus / Mythos", "none"],
+  "4": ["moment", "man at a desk on the right, plain room", "I'm done coding with AI", "real"],
+  "5": ["novelty", "three phones lying flat, each glowing a different color", "WAIT, WE ARE ALL AI?", "none"],
+  "6": ["result", "split in two, a game character each side, logos on top", "ChatGPT / Gemini", "none"],
+  "7": ["result", "two logos with a spark between, man on the right", "PICK THE RIGHT AI", "real"],
+  "8": ["story", "cartoon plane with AI logos as passengers, red crosses under some", "ONE MUST BE SACRIFICED", "none"],
+  "9": ["result", "split game screens, rank badges on each", "YOU PLACED #2 / #1", "none"],
+  "10": ["result", "split in two, same race game made by each model", "GPT 6 Astra / Opus 5.5", "none"],
+  "11": ["story", "one chart curve with a dot on it, two labelled futures ahead", "WE'RE HERE / DARK FARMS / HUMAN ZOO", "none"],
+  "12": ["moment", "small game characters with speech bubbles and logos", "MOVE!! / I'm an idiot... / I CAN'T GO RIGHT!", "none"]
+ },
+ "ai-news": {
+  "1": ["novelty", "a chip cut open and drawn like a lit city", "INSIDE ONE CHIP", "none"],
+  "4": ["story", "one green chart line that climbs and then falls off a cliff, arrow pointing at the peak", "After The Burst / AI Bubble", "none"],
+  "5": ["moment", "a real photo of a film set, no design", "no text", "real, small"],
+  "7": ["result", "company logo left, the CEO on stage right", "Keynote", "real"],
+  "8": ["story", "serious man on the right, dark background, one word in red", "THE NEXT FEW YEARS WILL BREAK PEOPLE", "real"],
+  "9": ["novelty", "the Earth wrapped by a huge creature", "A SCENARIO", "none"],
+  "10": ["story", "two faces and a red arrow falling", "NO MORE BANK OF JENSEN", "real"],
+  "12": ["transformation", "two near-identical faces side by side, labelled", "AI / ACTOR", "real"]
+ },
+ "ai-launches": {
+  "1": ["result", "six panels of the same car scene, one per effort level, each labelled", "Opus 5.5 / Low Medium High Extra Max Ultracode", "none"],
+  "2": ["result", "presenter in the middle, stickman scenes around her", "Gemini 4 Argon", "real"],
+  "3": ["result", "presenter with a finger to her lips, logo and an arrow", "Unlimited Opus 5.5 Free", "real"],
+  "4": ["result", "three things the model made, shown as tiles", "OPUS 5.5 CAN DO THIS!", "none"],
+  "5": ["novelty", "a screenshot of a viewer's comment as the whole thumbnail", "This is the best video about the development of LLM models...", "none"],
+  "6": ["result", "split in two, same hero scene made by each model, engine logo", "GPT-6 ASTRA / OPUS 5.5", "none"],
+  "7": ["novelty", "a crowd of small orange robots against one big one", "Haiku 5.5 ARMY / Opus 5.5", "none"],
+  "8": ["result", "a desk seen through a headset, floating panel", "Siri AI", "none"],
+  "9": ["moment", "man with his hand over his face", "no text", "real"],
+  "10": ["novelty", "the model's logo breaking into dust", "ITS OVER", "none"],
+  "11": ["moment", "shocked man beside a screen of code", "IT'S HACKING EVERYTHING", "real, mouth open"],
+  "12": ["result", "three panels, the same game character in three engines, logo on each", "Unity / Godot / Unreal", "none"]
+ },
+ "ai-prompting": {
+  "2": ["transformation", "a chart with two curves and labelled axes", "YOU + ChatGPT / everyone else / GRADES / LEARNING SPEED", "none"],
+  "3": ["result", "presenter holding the app logo, time badge", "Claude 20 Min / PRO", "real"],
+  "4": ["transformation", "presenter beside a curve that shoots up", "THIS SH*T WORKS", "real"],
+  "5": ["result", "presenter with the app's menu shown large", "MASTER CLAUDE / Beginner to PRO", "real"],
+  "6": ["result", "presenter right, logo in the title block", "MASTER Claude IN 1 HOUR", "real"],
+  "7": ["result", "presenter right, a row of feature icons", "LEARN CLAUDE FULL COURSE", "real"],
+  "8": ["novelty", "a plain screenshot of the app's home screen, no design at all", "Afternoon, Steven", "none"],
+  "9": ["result", "presenter left, a view-count badge", "Prompt Engineering Full Course / 1M+ Views", "real"],
+  "10": ["story", "older man in the middle, a drawn path of weeks around him", "YOU'RE USING AI WRONG", "real"],
+  "11": ["result", "presenter left, a formula written out on the right", "Perfect Prompt = [task] + [context]", "real"],
+  "12": ["transformation", "man thinking, a curve marked old way and new way", "this sh*t works / old way", "real"]
+ },
+ "gaming-gta": {
+  "1": ["moment", "game characters mid-fight, game logo", "TREVOR BEING PSYCHOTIC", "game"],
+  "2": ["moment", "one game character's face, a spike about to hit it", "no text", "game"],
+  "3": ["novelty", "a street scene that looks too real to be the old game", "YEAH. ITS GTA 5", "none"],
+  "4": ["story", "a game character beside a large symbol", "no text", "game"],
+  "5": ["result", "a car on a forest road, photo-real", "no text", "none"],
+  "6": ["result", "character and car, graphics badge in the corner", "FULL GAME / RTX ON", "game"],
+  "7": ["moment", "a car in mid-air, a red circle on the key detail", "0.001%", "none"],
+  "8": ["result", "three main characters standing", "75 MODS", "game"],
+  "9": ["moment", "cars flying across a wet road", "no text", "none"],
+  "10": ["story", "a character seen from behind, facing a ruined city", "ZOMBIE SURVIVAL", "game"],
+  "11": ["moment", "a street scene with a red circle on one figure", "0.001%", "game"]
+ },
+ "infotainment-small": {
+  "1": ["moment", "an aerial photo of a flooded valley", "NEPAL FLOOD", "none"],
+  "2": ["story", "a drawn cartoon of two people at dinner", "$2 BILLION OF CHIPS", "drawn"],
+  "4": ["story", "an evidence board with a photo and red string", "WANTED.", "real"],
+  "6": ["novelty", "three game mascots with red bars over their eyes", "FAKE ADS", "drawn"],
+  "7": ["transformation", "a face in the middle, green arrows up on one side, red arrows down on the other", "no text", "real"],
+  "9": ["result", "a cut-away drawing of the Earth with a depth mark and a mountain for scale", "DEPTH label / Mount Everest", "none"],
+  "10": ["story", "an old cast photo", "WHY IT FAILED?", "real"],
+  "11": ["story", "a family photo", "MOM LIVING DOUBLE LIFE", "real"],
+  "12": ["moment", "a man at a microphone", "THIS WAS ROUGH", "real"]
+ }
+}

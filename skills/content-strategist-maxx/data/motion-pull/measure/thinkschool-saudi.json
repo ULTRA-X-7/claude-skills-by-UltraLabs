@@ -1,0 +1,30 @@
+{
+ "id": "U4Kvm8Zt-RU",
+ "label": "thinkschool-saudi",
+ "channel": "Think School",
+ "seconds": 1000.1,
+ "fps": 25.0,
+ "shots": 232,
+ "cuts_per_min": 13.9,
+ "shot_median_s": 2.56,
+ "shot_p10_s": 0.76,
+ "shot_p90_s": 9.71,
+ "shot_longest_s": 34.4,
+ "first15_shot_median_s": 2.36,
+ "still_share": 0.49,
+ "longest_hold_s": 14.6,
+ "holds_over_1s": 92,
+ "motion_mean": 1.37,
+ "moves_measured": 451,
+ "ease_shapes": {
+  "early peak (fast start, soft end)": 0.2,
+  "middle peak (ease in and out)": 0.31,
+  "late peak (speeds up)": 0.17,
+  "flat (linear)": 0.32
+ },
+ "bpm_est": 78.3,
+ "beat_strength": 0.026,
+ "cut_on_beat_lift": 1.05,
+ "cut_on_beat_share": 0.19,
+ "cut_on_beat_chance": 0.18
+}
