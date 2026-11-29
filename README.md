@@ -97,4 +97,6 @@ UltraLabs picked these skills. Only content-strategist-maxx was made by UltraLab
 | web-design-guidelines | uses Vercel's web-interface-guidelines |
 | design-taste-frontend, ui-ux-pro-max, remotion-best-practices, video-edit, video-understand | their original authors |
 
+The MIT LICENSE in this repo covers only content-strategist-maxx, its agents and this README. Each other skill keeps its own author's licence.
+
 Private repo: please don't re-share outside the people invited.
